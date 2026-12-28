@@ -5428,8 +5428,8 @@
       "chapterId": "my47hs9gdldhutv",
       "sectionId": "my47ghoct8zmew4",
       "needsEdit": false,
-      "manualClass": false,
-      "prompt": "Approche libérale : spéécialisation internationale",
+      "manualClass": true,
+      "prompt": "Approche libérale : spécialisation internationale",
       "modelAnswer": "•\tAdam Smith, 1776 : avantage absolu. Chaque pays se spécialise dans les productions où il est le plus productif.\n•\tDavid Ricardo, 1817 : avantage comparatif. Même un pays moins efficace dans toutes les productions gagne à se spécialiser là où son désavantage relatif est le plus faible.\n•\tHeckscher-Ohlin-Samuelson, complété en 1948 : un pays exporte les biens utilisant intensivement ses facteurs abondants et importe les biens utilisant ses facteurs rares. La demande accrue du facteur abondant devrait rapprocher les rémunérations entre pays.\n\n \nExemple de Ricardo : la spécialisation relative peut augmenter la production totale.\nL’avantage comparatif repose sur les coûts relatifs, pas sur la supériorité absolue. La division internationale du travail est présentée comme un jeu à somme positive."
     },
     {
@@ -5925,10 +5925,10 @@
       "chapterId": "my5xcwbz0yqq9yn",
       "sectionId": "my5xc4l3dboumbl",
       "needsEdit": false,
-      "manualClass": false,
+      "manualClass": true,
       "prompt": "Une carte représente un État dont le territoire principal est séparé d'une petite région appartenant au même pays. Cette région est entourée par plusieurs territoires étrangers et ne possède aucune continuité terrestre avec le territoire principal.\n\nComment qualifier cette région du point de vue de l'État auquel elle appartient ?",
       "options": [
-        "ne enclave, car toute discontinuité territoriale correspond nécessairement à un territoire entièrement entouré par un seul autre État.",
+        "Une enclave, car toute discontinuité territoriale correspond nécessairement à un territoire entièrement entouré par un seul autre État.",
         "Un État enclavé, car l'absence de continuité territoriale implique automatiquement l'absence d'accès maritime.",
         "Un périclave, car toute région éloignée du territoire principal est obligatoirement accessible uniquement par un État étranger.",
         "Une exclave, puisqu'il s'agit d'une partie du territoire national séparée du territoire principal."
@@ -6428,9 +6428,9 @@
       "chapterId": "my5xopli1zaofb7",
       "sectionId": "my5xnn9jnh4es8m",
       "needsEdit": false,
-      "manualClass": false,
-      "prompt": "Quels sont les différentes logique de votes ? Et comment découper l'espace politique, qu'est ce que cela peut entrainer ?",
-      "modelAnswer": "Le cours distingue quatre logiques de vote : vote d’échange (avantage attendu), vote communautaire (appartenance), vote d’opinion (préférences idéologiques) et vote de vedettariat (personnalisation autour d’une figure). Elles peuvent se combiner.\nDécouper un espace politique revient à choisir des critères : homogénéité, héritage historique, limites physiques, géométrie, bassins de vie, identité, pôle, religieux, langues, climat, milieux, autonomie ou stratégie électorale. Le gerrymandering est un découpage partisan visant à avantager un camp.\n\nScrutin majoritaire\tScrutin proportionnel\nFavorise généralement une majorité claire et un lien territorial fort entre élu et circonscription.\tTraduit plus fidèlement la diversité des suffrages et facilite la représentation des petits partis.\nPeut sous-représenter les voix dispersées et amplifier la victoire du premier.\tPeut fragmenter l’assemblée et rendre les coalitions nécessaires."
+      "manualClass": true,
+      "prompt": "Quels sont les différentes logique de votes ? Et comment découper l'espace politique, qu'est ce que cela peut entrainer ? Quels différences entre scrutin majoritaire et scrutin proportionnel ?",
+      "modelAnswer": "Le cours distingue quatre logiques de vote : vote d’échange (avantage attendu), vote communautaire (appartenance), vote d’opinion (préférences idéologiques) et vote de vedettariat (personnalisation autour d’une figure). Elles peuvent se combiner.\n\nDécouper un espace politique revient à choisir des critères : homogénéité, héritage historique, limites physiques, géométrie, bassins de vie, identité, pôle, religieux, langues, climat, milieux, autonomie ou stratégie électorale. Le gerrymandering est un découpage partisan visant à avantager un camp.\n\nScrutin majoritaire\t\nFavorise généralement une majorité claire et un lien territorial fort entre élu et circonscription.\tTraduit plus fidèlement la diversité des suffrages et facilite la représentation des petits partis.\nScrutin proportionnel\nPeut sous-représenter les voix dispersées et amplifier la victoire du premier.\tPeut fragmenter l’assemblée et rendre les coalitions nécessaires."
     },
     {
       "id": "my79mrs1wg2e50n",
