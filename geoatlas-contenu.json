@@ -6277,6 +6277,248 @@
       ],
       "correct": 2,
       "explanation": "Le constructivisme considère que les représentations et les catégories utilisées pour comprendre la réalité sont socialement construites. Dans le cas de l'eau, l'approche critique étudie comment la notion de pénurie est définie, mesurée et mobilisée dans les discours politiques. Elle peut servir à justifier des barrages, des restrictions, une tarification ou des demandes d'aide. Cette analyse ne nie pas les pénuries physiques, mais montre que leur interprétation et les solutions proposées dépendent également de choix sociaux et politiques."
+    },
+    {
+      "id": "my78ujij4k881j3",
+      "type": "open",
+      "courseId": "my5x7xxjuahgwes",
+      "chapterId": "my5xa97joz7xeqh",
+      "sectionId": "my5x9i07msyx4c4",
+      "needsEdit": false,
+      "manualClass": false,
+      "prompt": "Friedrich Ratzel, Halford Mackinder, Nicholas Spykman, Yves Lacoste :quels sont leurs idées de la geographie et leurs portées/limites ?",
+      "modelAnswer": "Auteur / date\tIdée centrale\tPortée et limite\nFriedrich Ratzel (1844-1904)\tRelations entre l’État et le milieu ; vision organiciste de l’État influencée par Darwin et Lamarck.\tSes idées ont été instrumentalisées par le pangermanisme puis l’expansionnisme nazi. Ne pas confondre analyse historique et validation.\nHalford Mackinder (1861-1947)\tOpposition puissances terrestres / maritimes ; rôle stratégique du Heartland eurasiatique.\tModèle géostratégique global, simplificateur mais structurant.\nNicholas Spykman (1893-1943)\tRéinterprétation de Mackinder : importance du Rimland, bordure littorale de l’Eurasie.\tÉclaire la recherche d’accès maritimes et le contrôle des périphéries.\nYves Lacoste (1976)\tLa géographie sert aussi à agir, décider et faire la guerre ; réhabilitation de sa dimension politique.\tCritique l’opposition entre géographie académique « neutre » et géographie utile au pouvoir.\n\nÀ retenir : Le discrédit de la géopolitique après 1945 explique le recul de la discipline en Europe francophone et germanophone. Son renouveau affirme que l’espace n’est jamais politiquement neutre."
+    },
+    {
+      "id": "my78vtyjtbxgi30",
+      "type": "open",
+      "courseId": "my5x7xxjuahgwes",
+      "chapterId": "my5xaqmf1gauu94",
+      "sectionId": "my5xafp3rszm5v0",
+      "needsEdit": false,
+      "manualClass": false,
+      "prompt": "La construction de l'état selon Thomas Hobbes et Ferdinand Tönnies.",
+      "modelAnswer": "Dans Le Léviathan, Thomas Hobbes (1588-1679) part d’un état de nature où chaque individu poursuit sa survie. La concurrence et la violence rendent cette survie incertaine. Les individus acceptent donc des règles communes, des sanctions et une autorité dotée du monopole de la violence légitime afin de produire de la sécurité.\n\t\nFerdinand Tönnies distingue la communauté, fondée sur un élément partagé, de la société, qui ajoute une organisation formalisée, des statuts et des règles. L’État est donc plus qu’un simple regroupement humain : c’est une organisation territorialisée."
+    },
+    {
+      "id": "my78w98inbi83r4",
+      "type": "flash",
+      "courseId": "my5x7xxjuahgwes",
+      "chapterId": "my5xaqmf1gauu94",
+      "sectionId": "my5xafp3rszm5v0",
+      "needsEdit": false,
+      "manualClass": false,
+      "prompt": "Etat definition",
+      "modelAnswer": "Un État suppose l’interaction de trois composantes : un territoire, une population et un système d’organisation politique. Leur simple coexistence ne suffit pas ; un projet politique doit les articuler."
+    },
+    {
+      "id": "my78xsl6qftnbb3",
+      "type": "open",
+      "courseId": "my5x7xxjuahgwes",
+      "chapterId": "my5xb1b4g23elwz",
+      "sectionId": "my5xafp3rszm5v0",
+      "needsEdit": false,
+      "manualClass": false,
+      "prompt": "Qu'est ce qu'est le regnum, le dominium et les finalités du pouvoir ? Exemple du Libéria.",
+      "modelAnswer": "•\tRegnum : pouvoir exercé sur une population.\n•\tDominium : maîtrise exercée sur un territoire.\n•\tSelon les régimes, la priorité peut être la prospérité du territoire, celle de la population ou la conservation du système politique lui-même.\nL’exemple du Libéria (indépendance en 1847) illustre la combinaison d’un projet collectif, d’une population et d’un espace politique. Le support le présente comme le premier État africain au sens contemporain ; cette qualification est discutable et doit être comprise comme une formulation du cours, non comme un consensus historiographique."
+    },
+    {
+      "id": "my78ytabttryqbt",
+      "type": "open",
+      "courseId": "my5x7xxjuahgwes",
+      "chapterId": "my5xbxljur84ua8",
+      "sectionId": "my5xafp3rszm5v0",
+      "needsEdit": false,
+      "manualClass": false,
+      "prompt": "Différences entre fonctions régaliennes et fonctions de l'état providence :",
+      "modelAnswer": "Fonctions régaliennes\tFonctions de l’État-providence\nDéfense et diplomatie\tProtection sociale\nPolice intérieure\tPromotion de l’économie\nJustice\tÉquipements et aménagement\nImpôts et monnaie\tÉducation\n\tPatrimoine et environnement\n\nLien logique : L’État contrôle un espace pour exercer ses compétences. Sa capacité dépend donc de la circulation de l’information, de l’accessibilité, des ressources, des réseaux et de l’adhésion de la population."
+    },
+    {
+      "id": "my7904eq239og6w",
+      "type": "open",
+      "courseId": "my5x7xxjuahgwes",
+      "chapterId": "my5xchjkm8hyhxa",
+      "sectionId": "my5xc4l3dboumbl",
+      "needsEdit": false,
+      "manualClass": false,
+      "prompt": "La taille, la forme et la compacité de l'état : quels sont les conséquences ? (Ex: Chili)",
+      "modelAnswer": "La taille n’a pas de valeur politique absolue. Un vaste territoire augmente la probabilité de disposer de ressources variées et offre une profondeur stratégique, mais rend le contrôle, l’administration et la cohésion plus difficiles. Les distances, les barrières physiques et la diversité régionale peuvent renforcer les forces centrifuges, c’est-à-dire les tendances à l’autonomisation des périphéries.\nLa compacité désigne le degré auquel un territoire se rapproche d’une forme ramassée. Un État compact réduit généralement la longueur des frontières, facilite les communications internes et rapproche les périphéries du centre. À l’inverse, un territoire très allongé, fragmenté ou archipélagique peut compliquer la gestion et l’intégration nationale.\nExemple : Le Chili, très allongé, connaît de fortes distances internes. La Russie a historiquement bénéficié d’une profondeur stratégique lors des invasions napoléonienne et allemande, mais l’immensité accroît aussi les coûts de contrôle."
+    },
+    {
+      "id": "my792l231kbucvm",
+      "type": "open",
+      "courseId": "my5x7xxjuahgwes",
+      "chapterId": "my5xcwbz0yqq9yn",
+      "sectionId": "my5xc4l3dboumbl",
+      "needsEdit": false,
+      "manualClass": false,
+      "prompt": "Position, situation et discontinuités + différence entre : enclave, état enclavé, exclave et périclave.",
+      "modelAnswer": "La position est la localisation absolue, notamment par rapport aux zones climatiques. La situation exprime la localisation relative par rapport aux voisins, aux mers, aux routes et aux rapports de force. Un État tampon est situé entre des puissances concurrentes ; le support cite la Belgique comme exemple historique.\n\nNotion\tDéfinition\tExemple \nEnclave\tTerritoire entièrement entouré par un autre État.\tLesotho en Afrique du Sud\nÉtat enclavé\tÉtat sans accès direct à la mer.\tBotswana. La Gambie possède un accès à l’Atlantique et n’est donc pas enclavée au sens strict.\nExclave\tPartie d’un État séparée du territoire principal.\tAlaska ; Kaliningrad.\nPériclave\tTerritoire accessible par voie terrestre seulement en traversant un État étranger.\tUSA, Canada"
+    },
+    {
+      "id": "my793g8j4u9ryw4",
+      "type": "open",
+      "courseId": "my5x7xxjuahgwes",
+      "chapterId": "my5xd9xbgueyqvm",
+      "sectionId": "my5xc4l3dboumbl",
+      "needsEdit": false,
+      "manualClass": false,
+      "prompt": "Connectivité et nodalité",
+      "modelAnswer": "La connectivité décrit la qualité des liaisons entre les parties d’un territoire. Elle dépend de la forme, du relief et des infrastructures de transport et de communication. La nodalité renvoie à l’importance des nœuds de polarisation, surtout les villes, qui organisent les flux et le réseau urbain. Un État fonctionne d’autant mieux que ses centres sont reliés et que ses périphéries ne sont pas durablement isolées.\nComment diviser un état ?"
+    },
+    {
+      "id": "my79ajx6zszeyry",
+      "type": "open",
+      "courseId": "my5x7xxjuahgwes",
+      "chapterId": "my5xdrcgubr4n5r",
+      "sectionId": "my5xdhpj5hwh9a0",
+      "needsEdit": false,
+      "manualClass": false,
+      "prompt": "Nombre et densité, santé et structure d'âge, technologie et éducation, diversité culturelle : quels sont les conséquence de ces facteurs sur l'état ?",
+      "modelAnswer": "•\tNombre et densité : influencent le potentiel économique, fiscal et militaire, mais comptent surtout par leur répartition.\n•\tSanté et structure par âge : conditionnent la capacité productive et le renouvellement démographique.\n•\tTechnologie et éducation : déterminent la maîtrise technique, la productivité et l’organisation.\n•\tDiversité culturelle : peut compliquer l’unification politique, mais elle peut aussi constituer une richesse."
+    },
+    {
+      "id": "my79d7ztrt60cfa",
+      "type": "open",
+      "courseId": "my5x7xxjuahgwes",
+      "chapterId": "my5xe4o7v04i68c",
+      "sectionId": "my5xdhpj5hwh9a0",
+      "needsEdit": false,
+      "manualClass": false,
+      "prompt": "Allégeance/loyauté : comment la modifié ? (propagande)(Ex: Mobutu)",
+      "modelAnswer": "L’allégeance est la loyauté de la population envers l’État. Elle ne découle pas automatiquement des frontières. Les autorités peuvent la renforcer par une iconographie nationale : capitale monumentale, drapeau, hymne, équipe sportive, chef de l’État ou récit fondateur. La propagande insiste souvent sur l’ancienneté historique, la singularité du peuple et la performance du régime. (très vieux, on est les meilleurs, les autres ne sont pas bon)\nExemple - Sous Mobutu, la « zaïrianisation » a transformé noms, monnaie et symboles pour construire une identité politique distincte de l’influence belge."
+    },
+    {
+      "id": "my79fwdupjgzqh9",
+      "type": "open",
+      "courseId": "my5x7xxjuahgwes",
+      "chapterId": "my5xn7l309zrm50",
+      "sectionId": "my5xdhpj5hwh9a0",
+      "needsEdit": false,
+      "manualClass": false,
+      "prompt": "Nation ethnoculturelle, civique/politique, par interaction, droit du sang et droit du sol : quels en sont les principes et les limites ?",
+      "modelAnswer": "Distinction\tPrincipe\tLimite\nJus sanguinis - droit du sang\tNationalité transmise par la filiation.\tNe correspond jamais parfaitement aux appartenances culturelles.\nJus soli - droit du sol\tNationalité liée à la naissance sur le territoire, selon les conditions juridiques nationales.\tLe support oppose trop schématiquement pays « germaniques » et « latins » ; les droits contemporains combinent souvent plusieurs critères.\nNation ethnoculturelle\tConscience d’une identité commune fondée sur des traits culturels ou un lignage.\tRisque d’exclusion ; définition de l’ethnie variable.\nNation civique / politique\tAdhésion à une idée politique et à des institutions communes.\tPeut réunir une population plurilingue ou multireligieuse.\nNation par interaction\tInterdépendance produite par les échanges et la reconnaissance réciproque.\tProcessus progressif, sans garantie d’unité durable.\n\nL’État-nation idéal superpose territoire étatique et nation. Cette coïncidence est rare : il existe des minorités transfrontalières, des sous-nations internes et des nations sans État, comme le Pays basque. La Yougoslavie de Tito a cherché à produire une identité commune par le mélange et le non-alignement ; les guerres de 1991-2001 en ont montré les limites."
+    },
+    {
+      "id": "my79hazlf4flkwi",
+      "type": "open",
+      "courseId": "my5x7xxjuahgwes",
+      "chapterId": "my5xnzfbo4cprm8",
+      "sectionId": "my5xnn9jnh4es8m",
+      "needsEdit": false,
+      "manualClass": false,
+      "prompt": "Quels sont les différents type de crise et leurs question centrale ?",
+      "modelAnswer": "Binder et al. (1971) décrivent la démocratisation comme une succession de crises que l’État doit résoudre. Elles sont interdépendantes : une faible emprise territoriale limite la redistribution, ce qui fragilise la légitimité et la participation.\n\nCrise\tQuestion centrale\nIdentité\tComment intégrer différents groupes dans une communauté nationale ?\nLégitimité\tPourquoi l’autorité politique est-elle reconnue comme valable ?\nParticipation\tQui prend part à la décision, notamment par le suffrage universel ?\nRedistribution\tComment répartir ressources, services publics et investissements territoriaux ?\nPénétration\tL’État exerce-t-il réellement son autorité sur tout le territoire et la société ?"
+    },
+    {
+      "id": "my79i6peabgmvjv",
+      "type": "open",
+      "courseId": "my5x7xxjuahgwes",
+      "chapterId": "my5xocpr6t2m30e",
+      "sectionId": "my5xnn9jnh4es8m",
+      "needsEdit": false,
+      "manualClass": false,
+      "prompt": "Qu'est ce qu'est la polyarchie selon Robert Dahl ?",
+      "modelAnswer": "Il désigne un régime où la compétition politique et la participation sont institutionnalisées.\n•\tDécisions contrôlées par des représentants élus.\n•\tÉlections libres, régulières et fréquentes.\n•\tÉligibilité de presque tous les citoyens adultes.\n•\tDroit de vote largement ouvert.\n•\tLiberté d’expression.\n•\tPluralisme de l’information.\n•\tLiberté d’association indépendante du pouvoir et existence d’une société civile.\nAttention - Une démocratie ne se réduit pas au vote. Elle suppose aussi des libertés publiques, une information pluraliste, une compétition réelle et des associations autonomes."
+    },
+    {
+      "id": "my79kv01p2n3fyx",
+      "type": "open",
+      "courseId": "my5x7xxjuahgwes",
+      "chapterId": "my5xopli1zaofb7",
+      "sectionId": "my5xnn9jnh4es8m",
+      "needsEdit": false,
+      "manualClass": false,
+      "prompt": "Quels sont les différentes logique de votes ? Et comment découper l'espace politique, qu'est ce que cela peut entrainer ?",
+      "modelAnswer": "Le cours distingue quatre logiques de vote : vote d’échange (avantage attendu), vote communautaire (appartenance), vote d’opinion (préférences idéologiques) et vote de vedettariat (personnalisation autour d’une figure). Elles peuvent se combiner.\nDécouper un espace politique revient à choisir des critères : homogénéité, héritage historique, limites physiques, géométrie, bassins de vie, identité, pôle, religieux, langues, climat, milieux, autonomie ou stratégie électorale. Le gerrymandering est un découpage partisan visant à avantager un camp.\n\nScrutin majoritaire\tScrutin proportionnel\nFavorise généralement une majorité claire et un lien territorial fort entre élu et circonscription.\tTraduit plus fidèlement la diversité des suffrages et facilite la représentation des petits partis.\nPeut sous-représenter les voix dispersées et amplifier la victoire du premier.\tPeut fragmenter l’assemblée et rendre les coalitions nécessaires."
+    },
+    {
+      "id": "my79mrs1wg2e50n",
+      "type": "open",
+      "courseId": "my5x7xxjuahgwes",
+      "chapterId": "my5xp7tzj574064",
+      "sectionId": "my5xoz0fmkuye4x",
+      "needsEdit": false,
+      "manualClass": false,
+      "prompt": "Comment analyser un conflit géopolitique ?",
+      "modelAnswer": "La grille proposée par Philippe Gourdin (2010) articule quatre dimensions. Elle évite les explications monocausales : une ressource n’engendre pas mécaniquement un conflit ; elle devient conflictuelle lorsqu’elle se combine à des clivages, des stratégies et des interventions.\n\nDimension\tQuestions à poser\tÉléments\n1. Territoire\tOù se situe le conflit et quelles contraintes spatiales comptent ?\tAccès à la mer, carrefour, voisinage, relief, climat, végétation, eau, terres, hydrocarbures, minerais.\n2. Hommes\tQuels groupes vivent dans l’espace et comment sont-ils répartis ?\tDémographie ; clivages ethniques, politiques et socio-économiques ; centres et périphéries.\n3. Motivations (pousse a agir VS arguments = justifications) \tPourquoi les acteurs se mobilisent-ils ?\tDéliquescence de l’État, oppression, ressources, protection, lieu symbolique, nationalisme, messianisme, contentieux historiques, impérialisme.\n4. Acteurs extérieurs\tQui intervient et avec quels intérêts ?\tÉtats, ONG, multinationales, mafias ; solidarité, hostilité, commerce, sécurité, puissance régionale, obligations internationales.\n\nMéthode - Toujours distinguer cause structurelle, élément déclencheur, acteurs directs, soutiens extérieurs, échelles d’analyse et représentations symboliques. Conclure en montrant comment ces facteurs se renforcent où se contredisent."
+    },
+    {
+      "id": "my79ougphmotctr",
+      "type": "open",
+      "courseId": "my5x7xxjuahgwes",
+      "chapterId": "my5xpptzuikblcs",
+      "sectionId": "my5xoz0fmkuye4x",
+      "needsEdit": false,
+      "manualClass": false,
+      "prompt": "ONU, OTAN, CECA/CEE/UE, OECE/OCDE, BRICS : date de création et fonction ?",
+      "modelAnswer": "Organisation\tDate indiquée dans le support\tFonction générale dans l’analyse\nONU\t1945\tSécurité collective et coopération internationale.\nOTAN\t1949\tAlliance politico-militaire.\nCECA / CEE / UE\t1952 / 1957 / 1993\tIntégration européenne progressive.\nOECE / OCDE\t1948 / 1960\tCoordination économique et politiques publiques.\nBRICS\t2011 dans le support\tConcertation de puissances émergentes ; la date correspond à l’intégration de l’Afrique du Sud au groupe.\n\nL’exemple du Darfour et du Soudan du Sud invite à croiser frontières, ressources, groupes humains, faiblesse de l’État et interventions régionales ou internationales. Une carte n’est utile que si elle sert à localiser les foyers, les flux, les ressources et les acteurs."
+    },
+    {
+      "id": "my79qa4pv3gz5mr",
+      "type": "open",
+      "courseId": "my5x7xxjuahgwes",
+      "chapterId": "my5xr7ivq6foma1",
+      "sectionId": "my5xqw8hu10g8xw",
+      "needsEdit": false,
+      "manualClass": false,
+      "prompt": "Comment est compose l'espace des grands lacs africains ?",
+      "modelAnswer": "La région des Grands Lacs africains se situe à la jonction de l'Afrique centrale et orientale. Elle comprend principalement l'est de la RDC, le Rwanda, le Burundi et l'Ouganda, mais peut également intégrer le Kenya, la Tanzanie et le Soudan du Sud selon le périmètre étudié.\nElle est caractérisée par un relief montagneux, une activité volcanique et la présence de grands lacs, notamment les lacs Victoria, Tanganyika, Kivu, Édouard et Albert.\nLes sols volcaniques fertiles et les conditions climatiques favorables de certaines hautes terres ont contribué au développement de foyers de peuplement importants.\nCependant, la région n'est pas homogène : les densités de population, les activités économiques et les structures politiques varient fortement.\nLes lacs constituent des axes de communication et de commerce, tandis que les reliefs montagneux et les infrastructures insuffisantes peuvent compliquer les déplacements terrestres et le contrôle politique des territoires."
+    },
+    {
+      "id": "my79ra1laybh1h0",
+      "type": "open",
+      "courseId": "my5x7xxjuahgwes",
+      "chapterId": "my5xr7ivq6foma1",
+      "sectionId": "my5xqw8hu10g8xw",
+      "needsEdit": false,
+      "manualClass": false,
+      "prompt": "Histoire et tension historique autour des grands lacs ?",
+      "modelAnswer": "Avant la colonisation européenne, la région des Grands Lacs était organisée autour de royaumes, de chefferies et de réseaux de circulation.\nLes sociétés locales reposaient notamment sur l'agriculture, l'élevage et les échanges. Les appartenances sociales et politiques étaient complexes et pouvaient évoluer selon les territoires et les périodes.\nDans certains contextes, les catégories Hutu et Tutsi étaient associées à des positions sociales et économiques, notamment à l'agriculture et à l'élevage. Ces distinctions ne constituaient toutefois pas des catégories professionnelles universelles.\nEntre la fin du XIXe siècle et les indépendances des années 1960, la colonisation européenne a profondément transformé les organisations politiques et territoriales.\nLes frontières coloniales ne correspondaient pas toujours aux territoires des royaumes précoloniaux ni aux espaces historiques de circulation.\nLa colonisation a également contribué à rigidifier certaines catégories identitaires et à les transformer en instruments administratifs et politiques.\nAprès les indépendances, les questions de citoyenneté, d'appartenance nationale, de contrôle territorial et d'accès aux ressources sont devenues des enjeux importants.\nLes conflits contemporains doivent donc être compris à partir de ces transformations historiques plutôt que comme la simple conséquence de rivalités ethniques anciennes."
+    },
+    {
+      "id": "my79sjrdc0siu0g",
+      "type": "open",
+      "courseId": "my5x7xxjuahgwes",
+      "chapterId": "my5xr7ivq6foma1",
+      "sectionId": "my5xqw8hu10g8xw",
+      "needsEdit": false,
+      "manualClass": true,
+      "prompt": "Migrations, frontières, conflits politiques et territoriaux quels sont les conséquences dans la région des grands lacs ?",
+      "modelAnswer": "Les frontières internationales de la région des Grands Lacs ne correspondent pas toujours aux espaces historiques de circulation des populations.\nPendant la période coloniale, certaines migrations ont été organisées pour répondre aux besoins économiques et aux demandes de main-d'œuvre.\nLa Mission d'immigration des Banyarwanda (MIB) constitue un exemple de ces déplacements, notamment depuis le Rwanda vers le Kivu, dans l'est du Congo belge.\nAprès les indépendances, les migrations ont contribué à soulever des questions de nationalité, de citoyenneté et d'accès à la terre.\nLes conflits politiques et les violences ont également provoqué de nouveaux déplacements de populations.\nLa région est ainsi marquée par des interactions entre migrations, pressions foncières, frontières héritées de la colonisation et rivalités politiques.\nCes tensions sont renforcées dans certains territoires par la fragmentation de l'autorité étatique et l'intervention de groupes armés ou d'acteurs extérieurs."
+    },
+    {
+      "id": "my79tme9rha42dd",
+      "type": "open",
+      "courseId": "my5x7xxjuahgwes",
+      "chapterId": "my5xr7ivq6foma1",
+      "sectionId": "my5xqw8hu10g8xw",
+      "needsEdit": false,
+      "manualClass": true,
+      "prompt": "Ressources présentes dans la région des grands lacs et leurs rôles dans les conflits ?",
+      "modelAnswer": "Les conflits dans la région des Grands Lacs africains ne peuvent pas être expliqués par un seul facteur.\nLes ressources naturelles, notamment les minerais, peuvent constituer des sources de financement pour certains groupes armés. Le contrôle des territoires, des routes commerciales et des points de passage permet également de prélever des taxes et de développer des activités économiques.\nCependant, les rivalités politiques, les conflits fonciers, les tensions identitaires et les héritages historiques jouent également un rôle important.\nLa faiblesse de l'autorité étatique dans certaines régions peut favoriser la coexistence de plusieurs groupes exerçant un contrôle territorial.\nLes interventions d'États voisins et d'autres acteurs extérieurs contribuent à donner une dimension régionale aux conflits.\n\nLes ressources naturelles peuvent donc contribuer à prolonger les violences, mais elles ne suffisent pas à expliquer leur origine."
+    },
+    {
+      "id": "my79v2sp7j1ru22",
+      "type": "open",
+      "courseId": "my5x7xxjuahgwes",
+      "chapterId": "my5xrp3quorwe3p",
+      "sectionId": "my5xrf7jefckg7z",
+      "needsEdit": false,
+      "manualClass": false,
+      "prompt": "La pénurie d'eau comment analyser les differents cas ?",
+      "modelAnswer": "La pénurie d'eau ne dépend pas uniquement de la quantité d'eau naturellement disponible sur un territoire.\nSon analyse doit prendre en compte plusieurs dimensions :\n•\tLa disponibilité physique : précipitations, cours d'eau, lacs et nappes souterraines.\n•\tLa répartition géographique : les ressources peuvent être abondantes à l'échelle nationale, mais insuffisantes dans certaines régions.\n•\tLa qualité : une eau polluée peut être inutilisable sans traitement.\n•\tL'accessibilité technique : les infrastructures de captage, de stockage, de purification et de distribution déterminent les possibilités d'utilisation.\n•\tLa gouvernance : les décisions publiques et les inégalités économiques influencent l'accès à la ressource.\n•\tLes échanges internationaux : les importations de produits agricoles ou industriels peuvent modifier les besoins locaux en eau.\nLa notion d'eau virtuelle désigne l'eau mobilisée directement ou indirectement dans la production des biens et services.\nAinsi, un territoire peut disposer de ressources hydriques importantes tout en connaissant des difficultés d'approvisionnement en raison d'infrastructures insuffisantes, d'inégalités sociales ou de problèmes de gouvernance.\nLa pénurie d'eau possède donc des dimensions naturelles, économiques, techniques et politiques."
+    },
+    {
+      "id": "my79whq9bnugi62",
+      "type": "open",
+      "courseId": "my5x7xxjuahgwes",
+      "chapterId": "my5xrp3quorwe3p",
+      "sectionId": "my5xrf7jefckg7z",
+      "needsEdit": false,
+      "manualClass": false,
+      "prompt": "Le constructivisme qu'est ce que c'est ? Et en de quoi le géographe doit faire preuve ?",
+      "modelAnswer": "Le constructivisme est une approche selon laquelle les représentations et les catégories utilisées pour comprendre la réalité sont construites socialement.\nEn géographie politique, cette approche conduit à analyser non seulement les phénomènes matériels, mais également les discours, les intérêts et les représentations qui leur donnent un sens.\nLa notion de pénurie d'eau constitue un exemple intéressant.\nPrésenter un territoire comme étant en situation de pénurie peut influencer les politiques publiques et les décisions économiques.\nCe discours peut notamment contribuer à justifier :\nLa construction de barrages.\nLe développement d'infrastructures hydrauliques.\nLa tarification de l'eau.\nDes restrictions de consommation.\nDes politiques plus strictes contre la pollution.\nDes demandes de financement ou d'aide internationale.\nCes décisions peuvent répondre à des besoins réels, mais elles doivent être analysées en fonction des acteurs concernés et de leurs intérêts.\nL'approche critique ne consiste pas à nier les pénuries physiques, mais à montrer que leur définition, leur mesure et les solutions proposées résultent également de choix politiques et sociaux."
     }
   ]
 }
