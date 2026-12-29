@@ -7051,7 +7051,7 @@
       "chapterId": "my8mqh98o05cail",
       "sectionId": "my8mq3fw6k6638e",
       "needsEdit": false,
-      "manualClass": false,
+      "manualClass": true,
       "prompt": "Pourquoi la tertiarisation de l'emploi ne permet-elle pas, à elle seule, de conclure que l'industrie a perdu son importance économique ?",
       "options": [
         "Parce que tous les services sont directement comptabilisés dans la production manufacturière.",
@@ -7059,7 +7059,7 @@
         "Parce qu'une partie des services reste indispensable à la production industrielle et que l'externalisation modifie les classements statistiques.",
         "Parce que les services ne participent pas à la création de valeur ajoutée."
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "L'approche néo-industrielle souligne les interdépendances entre industrie et services. La recherche, la maintenance, la logistique ou la commercialisation peuvent être classées dans le tertiaire tout en restant essentielles au fonctionnement industriel."
     },
     {
@@ -7642,8 +7642,8 @@
       "chapterId": "my8mtq7fhzvwgqq",
       "sectionId": "my8ms09ohh3y880",
       "needsEdit": false,
-      "manualClass": false,
-      "prompt": "Internationalisation du commerce de détail., choix de pays d'implantation, intégration et déploiement spatiale ?",
+      "manualClass": true,
+      "prompt": "Internationalisation du commerce de détail, choix de pays d'implantation, intégration et déploiement spatiale ?",
       "modelAnswer": "Le commerce de détail constitue le dernier maillon de la chaîne de distribution. Il vend principalement des marchandises en petites quantités aux particuliers : il relève donc essentiellement du B2C, en magasin ou hors magasin.\nLe choix d’un pays d’implantation dépend de quatre éléments principaux : l’attractivité du marché, le risque économique et politique, le degré de saturation et la pression temporelle (étude d’implantation faite par des géographes qui peut justifier un Chiffre d’Affaires). La fenêtre d’opportunité évolue en quatre phases : ouverture, sommet, maturation et fermeture. Une entreprise peut entrer par un partenariat local lorsque le marché s’ouvre, exploiter directement ses magasins pendant la croissance, cibler les principales villes lors de la maturation, puis privilégier l’acquisition d’acteurs existants lorsque l’immobilier devient coûteux et la concurrence intense.\nDans les chaînes pilotées par les acheteurs, fréquentes dans le vêtement, les marques et distributeurs contrôlent la conception, l’approvisionnement et la commercialisation, mais peuvent externaliser la fabrication. H&M correspond surtout à ce modèle. Zara conserve une intégration plus forte afin de réagir rapidement aux informations remontant des magasins, de limiter les stocks et de renouveler fréquemment l’offre.\nLe déploiement spatial d’un réseau peut suivre une hiérarchie urbaine ascendante ou descendante, rester concentré sur certaines villes ou se diffuser progressivement par proximité. Le choix dépend de la nationalité et de l’histoire de la firme, de son organisation, du niveau de gamme, de la taille des magasins, de la concurrence et de l’offre immobilière. Les investisseurs, promoteurs et commercialisateurs participent donc directement à la géographie des implantations."
     },
     {
