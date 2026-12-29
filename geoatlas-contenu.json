@@ -3,6 +3,170 @@
   "version": 1,
   "courses": [
     {
+      "id": "my8mnekona4r3e8",
+      "title": "Localisation des activités économiques",
+      "theme": "",
+      "sections": [
+        {
+          "id": "my8mq3fw6k6638e",
+          "title": "Délimiter les activités économiques",
+          "chapters": [
+            {
+              "id": "my8mqh98o05cail",
+              "title": "Industrie",
+              "body": "L’industrie regroupe les activités de transformation visant la production de biens matériels. Cette définition fonctionnelle ne coïncide toutefois pas parfaitement avec les classements statistiques : la mise en bouteille du vin peut relever de l’agriculture, tandis que la cuisson du pain en grande surface est classée dans les services.\nDéfinition : Le tertiaire industriel regroupe les services indispensables au fonctionnement d’une entreprise industrielle : transport, maintenance, nettoyage, comptabilité, recherche, direction ou commercialisation.\nLe classement dépend de l’organisation. Une activité de service réalisée dans l’entreprise et sur le même site peut rester comptée dans l’industrie. Si elle est externalisée ou déplacée, elle est comptée dans le tertiaire. L’externalisation peut donc donner l’impression d’une désindustrialisation plus forte qu’elle ne l’est réellement.\n\n \nEn Belgique, l’emploi industriel diminue fortement alors que le volume produit progresse : désindustrialisation de l’emploi ≠ disparition de la production.\nToujours distinguer désindustrialisation absolue de l’emploi, baisse relative du poids industriel et évolution du volume de production. Les statistiques dépendent du périmètre retenu.\nConcentration des entreprises et évolution de l'emploi\nLa concentration économique désigne le regroupement d'activités ou d'entreprises sous un contrôle commun, notamment par fusion ou acquisition. Elle peut entraîner une diminution de l'emploi sans réduction équivalente de la production.\nEn effet, lorsque deux entreprises fusionnent, certaines fonctions peuvent être regroupées afin d'éviter les doublons : administration, comptabilité, direction, logistique ou services commerciaux. La nouvelle organisation peut ainsi produire autant, voire davantage, avec moins de travailleurs.\nLa diminution de l'emploi industriel peut donc résulter de plusieurs mécanismes : gains de productivité, automatisation, externalisation, délocalisation et restructuration des entreprises. Ces mécanismes doivent être distingués d'une diminution réelle du volume de production."
+            },
+            {
+              "id": "my8mqvz8u9nvk6f",
+              "title": "Entreprise, établissement et fonctions",
+              "body": "Une entreprise est une unité juridique et décisionnelle ; un établissement est une unité localisée. Une même entreprise peut donc répartir ses fonctions entre plusieurs établissements.\nDéfinition : La disjonction fonctionnelle est la séparation spatiale des fonctions d’une même entreprise afin d’attribuer à chacune une localisation jugée optimale.\n\n \nExemple de disjonction fonctionnelle : direction, innovation, production et administration obéissent à des logiques de localisation différentes.\n\nFonction\tLocalisation recherchée\tLogique dominante\nProduction\tSites adaptés aux contraintes techniques, foncières, énergétiques et logistiques\tRéduire les coûts et sécuriser les flux\nInnovation / R-D\tProximité des universités, laboratoires, main-d’œuvre qualifiée\tAccès aux connaissances et aux réseaux\nDirection\tMétropoles, quartiers d’affaires, lieux prestigieux\tCommandement, accessibilité, image\nAdministration\tSouvent proche de la production ou centralisée\tCoordination et contrôle"
+            },
+            {
+              "id": "my8mr9v8wqc8fw7",
+              "title": "Sous-traitance, intérim et production postposée",
+              "body": "•\tTravail à façon : le donneur d’ordre fournit la matière et impose une étape précise au sous-traitant.\n•\tSous-traitance proprement dite : le sous-traitant achète les intrants et produit selon un cahier des charges.\n•\tSous-traitance d’excellence : le sous-traitant participe à la conception grâce à une compétence spécifique.\n•\tTravail intérimaire : l’agence est l’employeur, même si le travail est effectué dans l’industrie ; l’emploi est classé dans les services.\n•\tProduction postposée ou co-manufacturing : standardiser en amont et personnaliser au plus près de la commande, notamment par packaging ou co-packing.\n•\tArtisanat : production généralement réalisée en petite série par un entrepreneur indépendant, seul ou avec peu de salariés, reposant sur un savoir-faire personnel ou spécifique et parfois associée à la vente au détail. La frontière avec l’industrie reste imprécise et dépend des critères statistiques retenus.\nMécanisme clé : La fragmentation améliore flexibilité et réactivité, mais déplace les emplois entre secteurs statistiques, augmente les interdépendances et expose les territoires aux effets en cascade d’une fermeture.\nPourquoi externaliser ? Une entreprise choisit de « faire faire » plutôt que de « faire » afin d’accroître sa flexibilité, de réduire certains coûts et de se recentrer sur son cœur de métier. Les fonctions stratégiques, comme la recherche-développement ou la direction commerciale, sont moins facilement externalisées que les fonctions courantes, telles que le nettoyage, l’informatique, les services juridiques ou la logistique. Une externalisation systématique auprès d’un prestataire unique peut toutefois créer une forte interdépendance."
+            },
+            {
+              "id": "my8mrpcljfn8tlr",
+              "title": "Classer industries et services",
+              "body": "Triangle du service : un prestataire A transforme une réalité C, possédée ou utilisée par un client ou usager B, à la demande de celui-ci. Le résultat ne constitue pas un bien autonome pouvant circuler indépendamment de son support.\n\nIndustries\tDéfinition / exemple\nExtractives\tPrélèvement de ressources : mines et carrières.\nManufacturières\tTransformation de matières ou produits semi-élaborés en usine.\nÉnergie et eau\tProduction et distribution d’électricité, gaz et eau.\nConstruction / génie civil\tProduction sur chantier, souvent induite par population et investissement.\n\nLes industries peuvent aussi être classées par branche, par position dans la filière ou par contenu technologique. Une filière relie les étapes entre matière première et produit fini ; l’amont est proche des intrants, l’aval du marché final.\nUn service met à disposition une capacité technique ou intellectuelle. Il est souvent immatériel, interactif et consommé au moment de sa production, mais aucun de ces critères n’est absolu. La servuction désigne la production-consommation conjointe du service.\n\nContinuum bien-service : la plupart des produits combinent une composante matérielle et une composante de service. Un ordinateur et ses logiciels forment, par exemple, un bien-service complexe, tandis qu’une consultation relève davantage du service pur.\n\nB2B et B2C : Les activités B2B (business to business) fournissent des biens ou des services à d’autres entreprises. Les activités B2C (business to consumer) s’adressent directement aux consommateurs finaux. Les services B2B, comme la consultance, la logistique ou la comptabilité, sont généralement plus concentrés dans les métropoles et les grands centres économiques. Les activités B2C suivent davantage la répartition de la population et du pouvoir d’achat.\nDéfinition : Coproduction : participation opérationnelle du client. Copilotage : contrôle exercé par le client sur la conception ou l’exécution du service.\nConséquence spatiale : lorsque la coproduction et le copilotage sont faibles, le prestataire peut être éloigné du client. Lorsque l’un des deux est élevé, la proximité devient plus importante. Lorsqu’ils sont tous les deux élevés, une localisation métropolitaine est souvent favorisée, car elle facilite les interactions et l’accès à une clientèle spécialisée.\n\nDistinction\tPremière catégorie\tDeuxième catégorie\nCommerce / autres services\tLe commerce gère principalement des flux de marchandises et des stocks.\tLes autres services gèrent principalement des relations entre un prestataire et un client ou usager.\nServices aux entreprises / services aux particuliers\tServices destinés au système productif : consultance, comptabilité, logistique, informatique ou recherche. Ils sont généralement plus concentrés spatialement.\tServices destinés aux consommateurs finaux : commerce de détail, soins personnels ou loisirs. Leur localisation suit davantage la population.\nPublic / privé\tUn service public répond à un besoin d’intérêt général. Il n’est pas nécessairement produit par un organisme public ni fourni gratuitement.\tUn service privé est fourni par un opérateur privé, mais peut éventuellement recevoir un financement public.\nMarchand / non marchand\tUn service marchand est vendu à un prix couvrant au moins ses coûts de production, dans une logique de profit.\tUn service non marchand est fourni gratuitement ou à un prix non économiquement significatif et est financé partiellement ou totalement par des budgets publics.\nMoteur / induit\tUn service moteur stimule le développement et entraîne d’autres activités.\tUn service induit accompagne la croissance de la population ou d’activités déjà présentes.\nCommandement / service\tLe tertiaire de commandement rassemble les fonctions de direction et de décision.\tLe tertiaire de service fournit directement une prestation à une clientèle.\n\n\nL'hétérogénéité des services\nLe secteur tertiaire rassemble des activités très différentes, tant par leur organisation que par leurs besoins de localisation. Cette hétérogénéité s'explique notamment par la nature de la clientèle (B2B ou B2C), le mode de financement, l'intensité capitalistique, les qualifications nécessaires, la fréquence de consommation, le degré de standardisation et l'importance des interactions avec les clients.\n\nCes caractéristiques influencent directement la localisation des services. Les services nécessitant des contacts fréquents avec les consommateurs recherchent généralement une proximité avec leur clientèle. Les services spécialisés aux entreprises privilégient souvent les métropoles, où se concentrent les fonctions de commandement, les travailleurs qualifiés et les réseaux professionnels.\n\nÀ l'inverse, certains services standardisés ou réalisables à distance peuvent être localisés dans des territoires offrant des coûts plus faibles. Les technologies numériques permettent ainsi une dispersion de certaines fonctions, sans supprimer les avantages de la proximité pour les activités nécessitant des interactions complexes.\nMéthode statistique : En Belgique, l’ONSS (Office National de Sécurité Sociale) produit des données sur employeurs, établissements et travailleurs, selon la nomenclature européenne NACE. Avant toute comparaison spatiale ou temporelle, vérifier l’unité, le secteur et les changements de classement."
+            }
+          ]
+        },
+        {
+          "id": "my8ms09ohh3y880",
+          "title": "Chaîne de valeur, logistique et organisation des firmes",
+          "chapters": [
+            {
+              "id": "my8msdrwcftfmhl",
+              "title": "Chaîne de valeur",
+              "body": "Michael Porter (1986) décompose l’entreprise en activités principales et activités de soutien. La performance dépend de chaque maillon, mais aussi de leur coordination. La marge correspond à la valeur créée au-delà des coûts engagés. Le total de toutes les valeurs ajoutées d’un pays donne le PIB. Les dividendes = bénéfice/le nombre d’actionnaires. \n\nActivités principales\tActivités de soutien\nLogistique interne, production, logistique externe, commercialisation/vente, services après-vente\tInfrastructure de l’entreprise, ressources humaines, développement technologique, approvisionnements\n\nLa mondialisation des chaînes de valeur signifie que conception, composants, assemblage, logistique, vente et service peuvent être répartis entre plusieurs territoires et acteurs.\nChaîne de valeur et logistique : La chaîne de valeur rassemble toutes les activités qui contribuent à créer de la valeur, depuis les approvisionnements jusqu’au service après-vente. La logistique organise plus spécifiquement les flux matériels et informationnels entre les différentes opérations et les différents acteurs. Le supply chain management vise à synchroniser ces flux et à coordonner l’ensemble de la chaîne. La logistique vise à réduire le stockage qui coute cher. Le terme logistique vient du génie militaire."
+            },
+            {
+              "id": "my8mstm4nydiq2e",
+              "title": "Logistique et révolution des transports",
+              "body": "La révolution des transports combine hausse des capacités, vitesse et régularité, baisse de nombreux coûts et conteneurisation. Elle modifie la notion de distance : les territoires bien connectés deviennent relativement plus proches.\n•\tMarchandises : rôle du camion, maritimisation et intérêt des sites multimodaux eau–rail–route–air.\n•\tInformation : télécommunications et télématique permettent la coordination à distance.\n•\tPersonnes : automobile et transport aérien modifient l’accès aux services et au tourisme.\n\nLa maritimisation désigne l’importance croissante du transport maritime dans l’organisation des échanges et de la production. La conteneurisation facilite le passage d’un mode de transport à un autre et renforce les grands ports reliés à de vastes arrière-pays. Les ports les mieux connectés attirent entrepôts, plateformes multimodales et industries dépendantes des importations ou des exportations.\n\nMesurer la puissance logistique et portuaire :\n•\tEVP, équivalent vingt pieds : unité utilisée pour mesurer la capacité des navires et le trafic de conteneurs. Un conteneur standard de vingt pieds correspond à un EVP.\n•\tIndice de performance logistique (LPI) : indicateur de la Banque mondiale évaluant la performance logistique des pays à partir de six dimensions : efficacité douanière, qualité des infrastructures, organisation des expéditions internationales, compétence des services logistiques, traçabilité et respect des délais. Dans sa version historique fondée sur des enquêtes, il utilise une échelle de 1 à 5.\n•\tLSCI, indice de connectivité du transport maritime régulier : mesure le degré d’intégration d’un pays ou d’un port dans les réseaux maritimes internationaux.\n•\tHinterland ou arrière-pays : espace continental relié à un port et desservi par ses infrastructures routières, ferroviaires et fluviales.\n\nPolarité portuaire : un port devient un pôle lorsqu’il ne fait pas que recevoir des marchandises, mais concentre aussi des activités logistiques, industrielles et de commandement. La conteneurisation et la multimodalité renforcent les ports les mieux connectés, tandis que les ports moins accessibles risquent de perdre des flux.\nConséquence spatiale : la croissance du transport maritime favorise les grands littoraux industrialo-portuaires et les interfaces reliées à de vastes arrière-pays. Elle contribue cependant à concentrer les flux sur un nombre limité de ports dominants.\n\n•\tGéostratégie des transports maritimes. La maritimisation s’accompagne d’une massification rapide des flux : selon les données historiques du support, le volume transporté par mer a été multiplié par trois en environ vingt-cinq ans depuis 1990, et 80 à 90 % des échanges physiques mondiaux de biens étaient réalisés par voie maritime en 2013. Le centre de gravité des réseaux s’est déplacé vers l’Asie, qui est passée de 6 % des flux en 1890 à 38 % en 2008 et domine désormais largement la hiérarchie des ports à conteneurs.\n•\tLes routes se concentrent dans plusieurs passages stratégiques, notamment les détroits de Malacca et d’Ormuz, Bab el-Mandeb, Gibraltar, le Bosphore et les canaux de Suez et de Panama. Ces passages sont essentiels au commerce mondial, mais constituent aussi des points de vulnérabilité.\n•\tLa puissance d’un port dépend de ses connexions maritimes, mais également de son hinterland. Elle repose sur la capacité à massifier et à acheminer les flux par la voie fluviale, le rail et la route. Pour Liège et la Wallonie, l’enjeu consiste à capter une partie des flux des ports d’Anvers et de Rotterdam en complémentarité avec ceux-ci, tout en faisant face à la concurrence de l’axe rhénan et de Duisburg.\n•\tLa performance portuaire ne se mesure donc pas uniquement en tonnes ou en EVP. Elle dépend aussi de la connectivité, de la valeur ajoutée logistique et industrielle, de la gouvernance, des infrastructures et de la capacité à limiter les conflits sociaux et environnementaux.\nDéfinition : La logistique est la gestion coordonnée des flux matériels et informationnels. Le juste-à-temps vise un approvisionnement ni trop tôt, pour limiter les stocks, ni trop tard, pour éviter la rupture.\nOn distingue l’établissement logistique, le site aménagé, le pôle regroupant plusieurs sites à l’échelle locale et l’aire logistique à l’échelle métropolitaine ou régionale."
+            },
+            {
+              "id": "my8mtq7fhzvwgqq",
+              "title": "Expansion des firmes et commerce de détail",
+              "body": "La franchise permet à une enseigne de se développer rapidement : le franchiseur fournit marque, concept, approvisionnement et assistance ; le franchisé investit et exploite à ses risques selon un contrat. Elle se distingue du succursalisme, où la maison mère possède directement les points de vente. Permet de changer le personnel et donc d’engager des jeunes (pas encore indexé) = réduction des couts et diminution des risques (le franchisé prend le risque à la place de la maison mère). \nDans l’habillement, les modèles diffèrent : Zara/Inditex tend vers une intégration forte (propriétaire de presque toute la chaine), pilote rapidement les flux ; fait de la rétroaction (les statistiques des ventes nourrissent les créateurs) mais ne fait pas de pub (tout dans la localisation) ; H&M contrôle surtout conception et distribution tout en sous-traitant la production. D’autres modèles externalisent aussi la distribution. Les localisations des magasins suivent marchés, centralités, offre immobilière et concurrence.\n\nAdaptation des stratégies commerciales\t\t\t\t\t\t\t\t \nLes stratégies d'implantation commerciale évoluent en fonction des habitudes de consommation, de la concurrence et de l'accessibilité des marchés.\nIKEA illustre cette adaptation. Son modèle historique repose principalement sur de grands magasins périphériques, nécessitant d'importantes surfaces foncières et une bonne accessibilité automobile. Le développement du commerce en ligne et l'évolution des comportements d'achat favorisent cependant la diversification des formats commerciaux, notamment avec des points de vente plus petits et davantage intégrés aux espaces urbains.\nCet exemple montre que les entreprises ne conservent pas nécessairement la même stratégie spatiale au cours de leur développement. Elles doivent adapter leurs implantations aux transformations des marchés et aux contraintes territoriales.\n\nModèle\tProduction\tDistribution\tExemple\nIndustriel\tIntégrée\tFranchisée\tMango\nPatrimonial\tIntégrée\tIntégrée\tZara\nCommerçant\tExternalisée\tIntégrée\tH&M\nTransactionnel\tExternalisée\tExternalisée\tCamaïeu\n\nFenêtre d’opportunité : période pendant laquelle un marché offre à une enseigne une croissance suffisante, une concurrence encore limitée et un niveau de risque acceptable. Lorsque le marché se sature, l’avantage d’une nouvelle implantation diminue.\n\nApproche évolutionniste : Les choix présents dépendent des compétences accumulées, des réseaux et des décisions antérieures. Cette dépendance au sentier explique l’inertie : une grande firme ne change pas instantanément de stratégie. (comparaison avec les paquebots)\n\nAncrage ou embeddedness : les décisions d’une firme dépendent de son histoire et de son environnement. L’ancrage sociétal renvoie à la culture et à l’origine de l’entreprise ; l’ancrage territorial à ses implantations et aux caractéristiques locales ; l’ancrage relationnel à ses réseaux de fournisseurs, partenaires et acteurs immobiliers.\n\nInternationalisation du commerce de détail. Le commerce de détail constitue le dernier maillon de la chaîne de distribution. Il vend principalement des marchandises en petites quantités aux particuliers : il relève donc essentiellement du B2C, en magasin ou hors magasin.\nLe choix d’un pays d’implantation dépend de quatre éléments principaux : l’attractivité du marché, le risque économique et politique, le degré de saturation et la pression temporelle (étude d’implantation faite par des géographes qui peut justifier un Chiffre d’Affaires). La fenêtre d’opportunité évolue en quatre phases : ouverture, sommet, maturation et fermeture. Une entreprise peut entrer par un partenariat local lorsque le marché s’ouvre, exploiter directement ses magasins pendant la croissance, cibler les principales villes lors de la maturation, puis privilégier l’acquisition d’acteurs existants lorsque l’immobilier devient coûteux et la concurrence intense.\nDans les chaînes pilotées par les acheteurs, fréquentes dans le vêtement, les marques et distributeurs contrôlent la conception, l’approvisionnement et la commercialisation, mais peuvent externaliser la fabrication. H&M correspond surtout à ce modèle. Zara conserve une intégration plus forte afin de réagir rapidement aux informations remontant des magasins, de limiter les stocks et de renouveler fréquemment l’offre.\nLe déploiement spatial d’un réseau peut suivre une hiérarchie urbaine ascendante ou descendante, rester concentré sur certaines villes ou se diffuser progressivement par proximité. Le choix dépend de la nationalité et de l’histoire de la firme, de son organisation, du niveau de gamme, de la taille des magasins, de la concurrence et de l’offre immobilière. Les investisseurs, promoteurs et commercialisateurs participent donc directement à la géographie des implantations."
+            },
+            {
+              "id": "my8mu5h009aim04",
+              "title": "Taille et croissance des entreprises",
+              "body": "Les PME comptent moins de 250 travailleurs selon la définition européenne. Elles sont généralement plus souples et plus adaptables que les grandes entreprises, mais accèdent plus difficilement aux marchés financiers et dépendent davantage de l’implication de l’entrepreneur.\nLes grandes entreprises peuvent rechercher des économies d’échelle et se déployer à l’étranger par des investissements directs étrangers, c’est-à-dire des investissements donnant un contrôle durable sur une activité située dans un autre pays.\nDeux formes de croissance doivent être distinguées :\n•\tcroissance interne : création de nouvelles capacités, de nouveaux établissements ou de nouvelles activités par l’entreprise elle-même ;\n•\tcroissance externe : développement par fusion, acquisition ou prise de contrôle d’une autre entreprise.\nUne grande firme peut être intégrée, lorsqu’elle contrôle une grande partie de sa chaîne de valeur, ou fragmentée, lorsqu’elle répartit ou externalise ses fonctions entre plusieurs entreprises et territoires."
+            }
+          ]
+        },
+        {
+          "id": "my8muf6ld4kpfb2",
+          "title": "Mutations techniques, économiques et spatiales",
+          "chapters": [
+            {
+              "id": "my8muop0hjk7e9k",
+              "title": "Innovation et territoires",
+              "body": "L’innovation ne se réduit pas aux technologies. Elle peut concerner le produit, le procédé, l’organisation, le marketing ou la gestion. Les NTIC (nouvelles technologies de l’information et de la communication) transforment à la fois les services existants et créent de nouvelles activités.\nTerritoire innovant : Ce n’est pas seulement un lieu accueillant des entreprises innovantes. C’est un milieu socio-économique qui favorise apprentissage, créativité, coopération, formation et accès aux connaissances.\nLes laboratoires universitaires et les grandes entreprises favorisent la métropolisation des activités à haute valeur ajoutée. Les spin-offs valorisent des connaissances issues notamment de la recherche ; une spin-out quitte une organisation pour devenir indépendante.\n\nInnovation de rupture : une innovation de rupture modifie profondément un marché, les comportements des consommateurs ou les méthodes de production. Elle peut fragiliser les entreprises et les territoires spécialisés dans les anciennes technologies. L’apparition du smartphone, notamment avec l’iPhone, a par exemple bouleversé le marché de la téléphonie mobile et affaibli des entreprises comme Nokia. Une innovation produit donc toujours des territoires et des acteurs qui gagnent, tandis que d’autres perdent ou doivent se reconvertir.\n\nÉvolution des systèmes de production\nDans le capitalisme industriel traditionnel, l'organisation productive repose principalement sur une succession relativement linéaire : mobilisation des ressources, transformation technique, production et commercialisation. Les entreprises cherchent notamment à augmenter les volumes produits et à réduire les coûts unitaires.\nAvec la globalisation et le développement des technologies de l'information, les relations entre recherche, production et marché deviennent davantage interactives. Les entreprises utilisent les informations provenant des consommateurs pour adapter leurs produits, modifier leurs procédés et accélérer l'innovation.\nCette évolution favorise le raccourcissement des cycles de renouvellement des produits, la fragmentation internationale des chaînes de valeur et la concentration des fonctions d'innovation dans les territoires disposant de compétences scientifiques et technologiques.\nLes deux systèmes ne s'excluent toutefois pas : des productions standardisées et relativement linéaires continuent de coexister avec des organisations plus flexibles et innovantes."
+            },
+            {
+              "id": "my8mv044vcf9tyu",
+              "title": "Internationalisation, transnationalisation et globalisation",
+              "body": "Étape\tPériode indicative du cours\tCaractéristique\nInternationalisation\tJusqu’aux années 1960\tDéveloppement des flux d’exportation et complémentarités entre pays.\nTransnationalisation\tAnnées 1960–1980\tEssor des firmes multinationales, IDE (investissements directs étrangers) et implantations à l’étranger.\nGlobalisation\tDepuis les années 1980–1990\tRéseaux mondiaux de production et d’information, ouverture des frontières et finance globalisée.\nAttention : Une délocalisation est un transfert d’activité vers l’étranger. Un déplacement vers la périphérie dans le même pays relève plutôt de l’exurbanisation. Les gains de productivité expliquent une part majeure des pertes d’emplois industriels ; les délocalisations ont cependant des effets sectoriels et régionaux concentrés. Emplois robotisé ou délocalisé en fonctions du salaire. \n\nMutations sociales et évolution des services\nLa croissance et la localisation des services sont également influencées par les transformations de la société :\n- vieillissement de la population et développement des besoins de santé et d’aide aux personnes ;\n- réduction de la taille des ménages et éclatement de certaines structures familiales ;\n- augmentation du niveau de formation ;\n- progression du travail féminin ;\n- accroissement du temps consacré aux loisirs ;\n- multiculturalisme et diversification des besoins ;\n- augmentation moyenne des revenus, mais aussi dualisation sociale et inégalités d’accès aux services.\n\nCes évolutions stimulent les services aux personnes, la santé, la culture, l’éducation et les loisirs. Elles entraînent simultanément une externalisation de certaines tâches, comme la garde des enfants ou le nettoyage, et un développement du **self-service**, par exemple dans la distribution, le bricolage ou les services numériques.\n\nLes pouvoirs publics interviennent comme producteurs, financeurs ou régulateurs des services. Ils peuvent produire directement un service, le cofinancer ou confier sa réalisation à un opérateur privé.\n\nLa globalisation financière tend vers un marché des capitaux unique, global et intégré. Télécommunications, déréglementation, innovations financières et internationalisation des portefeuilles accroissent la mobilité des capitaux. Les actionnaires exercent davantage de pression sur les managers, ce qui favorise recentrage, externalisation, restructuration et parfois délocalisation."
+            },
+            {
+              "id": "my8mvaekihaij9u",
+              "title": "Société postindustrielle ou néo-industrielle ?",
+              "body": "Thèse postindustrielle\tCorrection néo-industrielle\nBell et Touraine, fin des années 1960–début 1970 : recul relatif de l’agriculture puis de l’industrie dans l’emploi, progression des services, du savoir et des cols blancs.\tAprès la crise des années 1970 : l’industrie reste centrale ; services et industrie se développent ensemble. L’externalisation transfère statistiquement des emplois industriels vers le tertiaire.\n\nIdée centrale : La tertiarisation de l’emploi ne signifie pas automatiquement que l’économie se détache de l’industrie : recherche, finance, logistique, marketing et maintenance restent articulés à la production.\n\nLecture de l’évolution sectorielle de l’emploi : la thèse postindustrielle représente généralement l’évolution de l’emploi au moyen de trois courbes. L’emploi agricole diminue progressivement, l’emploi industriel augmente puis recule, tandis que l’emploi dans les services progresse continuellement. Le « point des trois tiers » correspond au moment théorique où l’agriculture, l’industrie et les services représentent chacun environ un tiers de l’emploi. Le point culminant de la courbe industrielle marque le début de la désindustrialisation de l’emploi. Ces étapes ne sont toutefois pas atteintes au même moment dans tous les pays."
+            }
+          ]
+        },
+        {
+          "id": "my8mvgc3o5he1jj",
+          "title": "Trois cadres explicatifs majeurs",
+          "chapters": [
+            {
+              "id": "my8mw1d0g6kvwn4",
+              "title": "Cycles de Kondratieff",
+              "body": "diffusion d’innovations majeures. Chaque cycle alterne expansion, sommet, récession et dépression et produit une nouvelle géographie économique. \n\nCycle\tPériode indicative\tInnovations dominantes\tLocalisations favorisées\n1\t1780–1840\tMachine à vapeur, textile\tAngleterre et régions charbonnières\n2\t1840–1890\tChemin de fer, sidérurgie\tBassins miniers et charbonniers, dont la Wallonie\n3\t1890–1940\tÉlectricité, chimie, moteur à explosion\tGrandes villes et régions métropolitaines\n4\t1940–1990\tPétrochimie, automobile, électronique\tLittoraux industrialo-portuaires et métropoles, lieux de transfert. \n5\tDepuis env. 1990, discuté\tInformatique, télécommunications, connaissance, énergies renouvelables VS nouveaux pétrole. \tTechnopoles, métropoles mondiales, régions innovantes\n\nInertie industrielle et reconversion territoriale : l'exemple wallon\nL'évolution des facteurs de localisation ne provoque pas immédiatement le déplacement des activités industrielles. Les investissements déjà réalisés, les infrastructures, les qualifications de la main-d'œuvre et les réseaux de fournisseurs créent une inertie territoriale.\nLa Wallonie illustre ce phénomène. Son industrialisation s'est historiquement appuyée sur les ressources charbonnières, la sidérurgie et les infrastructures de transport. Le développement de nouvelles technologies, la diversification des sources d'énergie et la transformation des marchés ont progressivement réduit certains de ses avantages historiques.\nCependant, les activités industrielles ne disparaissent pas immédiatement lorsque leurs conditions initiales de localisation deviennent moins favorables. Leur maintien, leur déclin ou leur reconversion dépendent notamment des investissements, des politiques publiques et de la capacité des territoires à développer de nouvelles spécialisations.\n\nLimite : La périodisation, surtout du cinquième cycle, est discutée. Les anciennes activités ne disparaissent pas immédiatement : l’inertie industrielle prolonge des localisations devenues moins avantageuses.\n\nRévolution énergétique et localisation : l’énergie a longtemps constitué un facteur majeur de localisation industrielle, notamment à proximité des bassins charbonniers. Le développement de l’électricité, du gaz et des réseaux de transport énergétique a progressivement permis aux entreprises de s’éloigner des sources d’énergie. Cette contrainte n’a cependant pas disparu. Les prix de l’énergie, la sécurité de l’approvisionnement et les tensions géopolitiques peuvent à nouveau influencer fortement les localisations. La guerre en Ukraine a, par exemple, renforcé le recours européen au gaz naturel liquéfié importé par voie maritime (USA), ce qui valorise certains ports et terminaux énergétiques."
+            },
+            {
+              "id": "my8mw9n0d57pnn3",
+              "title": "Fordisme et post-fordisme",
+              "body": "L'école de la régulation et les régimes d'accumulation\nL'école de la régulation cherche à expliquer comment une économie capitaliste parvient à maintenir une certaine stabilité malgré les tensions entre production, consommation, salaires et profits.\nUn régime d'accumulation correspond à une organisation relativement cohérente de la production, de la répartition des revenus et de la consommation, permettant la poursuite de la croissance économique. Son fonctionnement dépend d'un mode de régulation, c'est-à-dire d'un ensemble d'institutions, de règles et de compromis sociaux.\nLe fordisme repose notamment sur la production de masse, les gains de productivité, la progression des salaires et la consommation de masse. Cette organisation favorise un certain équilibre entre l'augmentation de la production et celle de la demande.\nÀ partir des années 1970, les difficultés économiques, la saturation de certains marchés et la concurrence internationale fragilisent ce modèle. Les entreprises recherchent alors davantage de flexibilité, d'externalisation et d'internationalisation, caractéristiques généralement associées au post-fordisme.\nCes transformations modifient la géographie économique en favorisant la réorganisation des bassins industriels et la dispersion de certaines fonctions productives.\n\nDimension\tFordisme, 1945–1975\tPost-fordisme, apd 1970-75\nDemande\tPrévisible, consommation de masse\tDifférenciée, instable, préférence pour la variété\nProduction\tGrandes séries standardisées\tPetites séries, renouvellement, sur-mesure industriel\nTravail\tTaylorisme, chaîne, tâches banalisées\tPolyvalence, sous-traitance et flexibilité\nOrganisation\tGrande entreprise intégrée, hiérarchie lourde\tRéseaux d’entreprises, structures souples, externalisation, hiérarchie plus horizontale\nRégulation\tSalaires et politiques keynésiennes soutiennent la consommation\tConcurrence accrue, adaptation rapide, financiarisation, flexibilisation du travail et réorganisation des relations entre entreprises.\n\nLa crise du fordisme : saturation des marchés, concurrence internationale, chocs pétroliers et rigidité du système.\nLa flexibilité post-fordiste peut être numérique (volume d’emploi), fonctionnelle (répartition des tâches), économique (salaires), technique (outils programmables) ou organisationnelle (structures souples).\nMécanisme spatial : Le fordisme favorisait les grands bassins de main-d’œuvre et marchés de masse. Le post-fordisme fragmente les fonctions : innovation et commandement se concentrent dans les métropoles, production et logistique peuvent se déplacer selon coûts et accessibilité."
+            },
+            {
+              "id": "my8mwmr0ibkz6ad",
+              "title": "Externalités, agglomération et cœur–périphérie",
+              "body": "Définition : Une externalité est l’effet positif ou négatif de l’activité d’un agent sur un autre, sans transaction marchande directe.\n\nConcept\tMécanisme\tExemple\nÉconomie d’échelle\tLe coût moyen baisse quand le volume produit augmente.\tGrande usine ou réseau logistique.\nÉconomie de localisation\tEntreprises similaires concentrées : main-d’œuvre spécialisée, fournisseurs, réputation.\tDistrict industriel ou cluster sectoriel.\nÉconomie d’urbanisation\tActivités diverses profitent d’un grand marché, d’infrastructures et de services variés.\tMétropole.\nDéséconomie\tLa concentration produit aussi congestion, hausse foncière et nuisances.\tTemps de transport et loyers élevés.\n\nPaul Krugman explique une logique cumulative entre deux régions. Les entreprises arbitrent entre proximité des consommateurs et économies d’échelle. Une région initialement plus peuplée attire entreprises et emplois ; la demande et la variété y augmentent, renforçant encore son attractivité.\nCondition cœur–périphérie : La concentration dans une région-centre est favorisée lorsque les coûts de transport sont faibles, les économies d’échelle fortes et les consommateurs attachés à la diversité. Paradoxalement, une baisse des coûts de transport peut permettre de concentrer la production en quelques pôles puis de desservir les périphéries.\nLes systèmes productifs locaux regroupent entreprises et institutions. Alfred Marshall (1890) inspire le district industriel ; Michael Porter (1990) popularise le cluster ; le GREMI étudie les milieux innovateurs. Les pôles de compétitivité constituent des formes plus institutionnalisées."
+            }
+          ]
+        },
+        {
+          "id": "my8mwx30dl80fc3",
+          "title": "Les zones franches : interfaces de la mondialisation",
+          "chapters": [
+            {
+              "id": "my8mxd3gn20g1j0",
+              "title": "Définition et logique",
+              "body": "Définition : Une zone franche est un espace délimité bénéficiant d’un régime fiscal, douanier, financier ou administratif dérogatoire afin d’attirer les investissements et de stimuler commerce, industrie ou services. Un point franc applique un statut comparable à une entreprise ou à un site dispersé.\nLa zone crée un effet d’enclave : elle fonctionne partiellement comme un espace économique distinct du reste du territoire national. Les intrants peuvent être importés sans droits de douane, transformés puis réexportés ; une vente sur le marché national entraîne généralement le paiement des droits et taxes prévus.\n\n \nL’effet d’enclave combine fiscalité, douane, financement, infrastructures et simplification administrative pour réduire les coûts des entreprises.\n\nAvantage\tContenu\tEffet attendu\nFiscal\tImpôt faible ou nul pendant une durée définie\tAméliorer la rentabilité\nDouanier\tExemption sur intrants, exportations et impôt. \tFaciliter insertion dans les chaînes mondiales\nFinancier\tCrédit avantageux, rapatriement des bénéfices, pas de taxe sur le capital, pas de taxe sur les expatriées \tRéduire risque et coût du capital\nAdministratif\tGuichet unique et formalités simplifiées, appui des pouvoirs publics\tAccélérer l’implantation\nInfrastructurel\tTerrains viabilisés, énergie pas cher, locaux, ports/aéroports (nœuds de communication), \tRéduire coûts fixes et logistiques"
+            },
+            {
+              "id": "my8mxo2jpnkymbd",
+              "title": "Formes et vocations",
+              "body": "Les régimes peuvent prendre la forme d’une zone unique, de multiples zones, de points francs dispersés ou d’une combinaison. Les localisations privilégient fréquemment ports, aéroports, frontières et grands axes, car la zone doit jouer un rôle d’interface.\n\nÉchelles et insertion territoriale. Une zone franche peut avoir une vocation mondiale, régionale ou transfrontalière selon l’origine et la destination de ses flux. Son intérêt pour le pays d’accueil dépend des relations qu’elle construit avec l’économie nationale : emplois, fournisseurs locaux, sous-traitance, investissements, formation et transferts technologiques. Une zone peu intégrée reste une enclave vulnérable aux délocalisations en cascade. Une zone intégrée à une stratégie nationale peut, au contraire, favoriser la diversification et la montée en gamme.\n\nFonctionnement d'une zone franche commerciale\nUne zone franche commerciale permet de stocker, de conditionner, de transformer ou de réexporter des marchandises sous un régime douanier particulier. Les produits provenant de l'étranger peuvent généralement y entrer avec une suspension de certains droits et taxes, selon la réglementation applicable.\nLorsque les marchandises sont réexportées, elles peuvent quitter la zone sans avoir été soumises aux droits d'importation ordinaires du pays d'accueil. En revanche, lorsqu'elles sont mises en libre circulation sur le marché national, les droits et taxes applicables doivent normalement être acquittés.\nCe fonctionnement favorise les activités d'entreposage, de transit, de transformation et de distribution internationale. Les zones franches constituent ainsi des interfaces entre les réseaux commerciaux mondiaux et les économies nationales."
+            },
+            {
+              "id": "my8myaibqt3ku8h",
+              "title": "Conditions de réussite et risques",
+              "body": "Une zone franche réussit lorsqu’avantages locaux, connexion internationale, acteurs publics et privés et stratégie de montée en gamme se renforcent.\n\n\nPotentiel\tLimite / risque\nCréation d’emplois, exportations et entrées de devises\tEmplois peu qualifiés, rémunérations faibles ou précarité\nTransferts de technologie et de savoir-faire\tFaibles liens avec fournisseurs locaux, enclave\nEffet de cluster et infrastructures\tDépendance envers quelques firmes ou marchés\nMontée en gamme sectorielle\tMaintien dans des activités à faible valeur ajoutée\nAttractivité internationale\tCoût fiscal pour l’État et concurrence entre territoires"
+            },
+            {
+              "id": "my8myqot2b82jd5",
+              "title": "Exemples structurants",
+              "body": "Taïwan illustre une stratégie de sortie par le haut : agriculture, industries exportatrices intensives en travail, puis parcs scientifiques et hautes technologies.\n\nProgression de l’industrialisation en Asie : l’industrialisation s’est diffusée progressivement du Japon vers les nouveaux pays industrialisés d’Asie, puis vers la Chine et d’autres pays disposant d’une main-d’œuvre abondante et moins coûteuse. Les activités intensives en travail, comme le textile, ont ensuite été déplacées vers des pays tels que le Bangladesh. Ce déplacement progressif illustre la modification des avantages comparatifs : lorsque les salaires augmentent et que les économies montent en gamme, les productions les plus standardisées peuvent être transférées vers de nouveaux territoires.\n\nD’abord industries textiles car pas besoin de main d’œuvre qualifie. Puis sidérurgie, industrie de base qui prédisposent au reste de la chaine de production. Puis industries automobiles et chantiers navals. Puis électronique, … Sortie par le haut. Ex : Taiwan avant 1966 : agriculture, 1966 zone franche, 1986 parc technologique, maintenant tète de l’innovation (apd 2005). \n\nExemples : Shannon (Irlande) comme modèle aéroportuaire ; Djebel Ali comme interface portuaire mondiale ; Shenzhen comme zone économique spéciale intégrée à l’ouverture chinoise ; Maurice comme passage des activités manufacturières vers des services et une « cyber-économie » (super-connectivité) ; maquiladoras mexicaines comme points francs proches du marché américain ; Manaus pour attirer les industries au cœur de l’Amazonie : Colon et Porto-Rico comme modelés historiques. \nAttention : Les zones franches ne produisent pas automatiquement du développement. Le résultat dépend de leur articulation au territoire : fournisseurs locaux, formation, fiscalité, diffusion technologique, infrastructures et stratégie de diversification."
+            }
+          ]
+        },
+        {
+          "id": "my8mz1nhjqy0hsx",
+          "title": "Lire les conséquences spatiales",
+          "chapters": [
+            {
+              "id": "my8mzczg1ok9g2y",
+              "title": "Des territoires qui gagnent et d’autres qui perdent",
+              "body": "Les innovations, la baisse des coûts de transport et les décisions des firmes reconfigurent les avantages comparatifs. Les territoires gagnants cumulent connectivité, qualifications, recherche, services spécialisés et capacité institutionnelle. Les territoires perdants subissent spécialisation ancienne, enclavement, dépendance à un grand employeur ou difficulté de reconversion.\nLes ports et plateformes multimodales gagnent un rôle de polarité lorsque l’industrie et la logistique se maritimisent. Les métropoles concentrent commandement, finance, innovation et services supérieurs. Les périphéries peuvent attirer des fonctions standardisées, mais restent vulnérables aux relocalisations en cascade.\nLien logique : Une même transformation produit simultanément concentration et dispersion : dispersion internationale des étapes standardisables, concentration métropolitaine des fonctions stratégiques et concentration logistique sur quelques interfaces."
+            }
+          ]
+        },
+        {
+          "id": "my8mziir27be94u",
+          "title": "Préparation à l’examen",
+          "chapters": [
+            {
+              "id": "my8mzs70emtofpy",
+              "title": "Définitions essentielles",
+              "body": "Terme\tDéfinition \nDisjonction fonctionnelle\tSéparation spatiale des fonctions d’une entreprise selon leurs exigences de localisation.\nExternalisation\tRecours à un acteur extérieur pour une activité auparavant réalisée en interne.\nDélocalisation\tTransfert d’une activité vers un autre pays offrant un avantage comparatif.\nChaîne de valeur\tEnsemble coordonné des activités créant de la valeur, de l’amont à l’aval.\nLogistique\tGestion des flux matériels et informationnels pour synchroniser la chaîne.\nExternalité\tEffet sans transaction directe d’un agent sur un autre.\nÉconomie de localisation\tAvantage tiré de la concentration d’activités similaires.\nÉconomie d’urbanisation\tAvantage tiré de la diversité et de la densité urbaines.\nZone franche\tEspace dérogatoire fiscal, douanier ou administratif destiné à attirer les activités.\nMétropolisation\tConcentration des fonctions stratégiques dans les grandes métropoles."
+            },
+            {
+              "id": "my8n03l7yn7lnc2",
+              "title": "Auteurs, dates et repères",
+              "body": "Auteur / repère\tConcept\nN. Kondratieff\tCycles longs d’environ 50–60 ans liés à la diffusion d’innovations.\nF. Taylor, fin XIXe\tOrganisation scientifique et décomposition du travail.\nH. Ford, début XXe\tChaîne, standardisation et articulation production/consommation de masse.\nM. Porter, 1986 et 1990\tChaîne de valeur puis clusters.\nA. Marshall, 1890\tDistrict industriel et avantages de concentration.\nP. Krugman, 1991 ; Nobel 2008\tNouvelle économie géographique et logique cœur–périphérie.\nGATT 1947 ; OMC\tLibéralisation progressive des échanges ; OMC héritière du GATT."
+            },
+            {
+              "id": "my8n0gz8uvt45i2",
+              "title": "Distinctions à ne pas confondre",
+              "body": "•\tEntreprise / établissement ; industrie réelle / classement statistique.\n•\tDésindustrialisation de l’emploi / baisse de production.\n•\tSous-traitance / externalisation ; délocalisation / exurbanisation.\n•\tÉconomie d’échelle interne / économie de localisation / économie d’urbanisation.\n•\tFordisme / post-fordisme ; production de masse / flexibilité.\n•\tInternationalisation / transnationalisation / globalisation.\n•\tZone franche / point franc ; avantage offert / développement territorial réel."
+            },
+            {
+              "id": "my8n0rscpn7lkqm",
+              "title": "Questions probables",
+              "body": "•\tDisjonction fonctionnels\n•\tRévolution des transports\n•\tPolarité portuaire\n•\tCycle de Kondratieff\n•\tZone franche\n•\tConséquence spatiale (pq là et pas ailleurs)\n•\t« il y a toujours des territoires qui gagnent et d’autres qui perdent »\n•\tFordisme/post-fordisme\n•\tTransport cout\n•\tÉconomie d’échelle"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "my5x7xxjuahgwes",
       "title": "Géographie politique",
       "theme": "",
@@ -6519,6 +6683,1188 @@
       "manualClass": false,
       "prompt": "Le constructivisme qu'est ce que c'est ? Et en de quoi le géographe doit faire preuve ?",
       "modelAnswer": "Le constructivisme est une approche selon laquelle les représentations et les catégories utilisées pour comprendre la réalité sont construites socialement.\nEn géographie politique, cette approche conduit à analyser non seulement les phénomènes matériels, mais également les discours, les intérêts et les représentations qui leur donnent un sens.\nLa notion de pénurie d'eau constitue un exemple intéressant.\nPrésenter un territoire comme étant en situation de pénurie peut influencer les politiques publiques et les décisions économiques.\nCe discours peut notamment contribuer à justifier :\nLa construction de barrages.\nLe développement d'infrastructures hydrauliques.\nLa tarification de l'eau.\nDes restrictions de consommation.\nDes politiques plus strictes contre la pollution.\nDes demandes de financement ou d'aide internationale.\nCes décisions peuvent répondre à des besoins réels, mais elles doivent être analysées en fonction des acteurs concernés et de leurs intérêts.\nL'approche critique ne consiste pas à nier les pénuries physiques, mais à montrer que leur définition, leur mesure et les solutions proposées résultent également de choix politiques et sociaux."
+    },
+    {
+      "id": "my8ne6vwu71affz",
+      "type": "mcq",
+      "courseId": "my8mnekona4r3e8",
+      "chapterId": "my8mqh98o05cail",
+      "sectionId": "my8mq3fw6k6638e",
+      "needsEdit": false,
+      "manualClass": false,
+      "prompt": "Une entreprise industrielle externalise sa maintenance et sa comptabilité sans modifier ses volumes de production. Quelle interprétation statistique est la plus rigoureuse ?",
+      "options": [
+        "La production industrielle diminue nécessairement puisque deux fonctions productives disparaissent du secteur.",
+        "L'emploi industriel peut diminuer statistiquement alors que les activités continuent d'exister et que la production reste stable.",
+        "Le nombre d'établissements industriels diminue nécessairement, mais l'emploi total demeure identique.",
+        "Les fonctions externalisées restent systématiquement comptabilisées dans l'industrie dès lors qu'elles servent une usine."
+      ],
+      "correct": 1,
+      "explanation": "Le classement statistique dépend de l'organisation des activités. Des services auparavant réalisés en interne peuvent être transférés au tertiaire après externalisation. Une baisse de l'emploi industriel ne signifie donc pas nécessairement une diminution de la production industrielle."
+    },
+    {
+      "id": "my8nf3dnty8tlv2",
+      "type": "mcq",
+      "courseId": "my8mnekona4r3e8",
+      "chapterId": "my8mqvz8u9nvk6f",
+      "sectionId": "my8mq3fw6k6638e",
+      "needsEdit": false,
+      "manualClass": false,
+      "prompt": "Une entreprise possède un siège de direction dans une métropole, un laboratoire près d'une université et plusieurs usines proches d'infrastructures logistiques. Quel concept explique le mieux cette organisation ?",
+      "options": [
+        "La concentration économique, qui impose le regroupement physique de toutes les fonctions.",
+        "La désindustrialisation relative, qui traduit le recul de l'industrie dans l'économie.",
+        "La disjonction fonctionnelle, qui adapte la localisation de chaque fonction à ses exigences propres.",
+        "L'économie de localisation, qui suppose une concentration d'entreprises d'un même secteur."
+      ],
+      "correct": 2,
+      "explanation": "La disjonction fonctionnelle correspond à la séparation spatiale des fonctions d'une même entreprise. La direction recherche notamment les métropoles, l'innovation la proximité des connaissances et la production des sites adaptés aux contraintes techniques et logistiques."
+    },
+    {
+      "id": "my8nft6clyealrm",
+      "type": "mcq",
+      "courseId": "my8mnekona4r3e8",
+      "chapterId": "my8mr9v8wqc8fw7",
+      "sectionId": "my8mq3fw6k6638e",
+      "needsEdit": false,
+      "manualClass": false,
+      "prompt": "Un donneur d'ordre fournit lui-même la matière première à une entreprise extérieure et lui impose une opération de transformation précise. De quelle relation productive s'agit-il ?",
+      "options": [
+        "Une sous-traitance d'excellence, puisque le prestataire intervient dans une étape spécialisée.",
+        "Une sous-traitance proprement dite, puisque le prestataire réalise une opération définie par contrat.",
+        "Une production postposée, puisque l'opération est réalisée en dehors de l'entreprise principale.",
+        "Un travail à façon, puisque le donneur d'ordre fournit la matière et définit l'opération."
+      ],
+      "correct": 3,
+      "explanation": "Dans le travail à façon, le donneur d'ordre fournit la matière et impose une étape précise. Dans la sous-traitance proprement dite, le sous-traitant achète les intrants. Dans la sous-traitance d'excellence, il contribue également à la conception grâce à ses compétences spécifiques."
+    },
+    {
+      "id": "my8ngu9wzgi43n3",
+      "type": "mcq",
+      "courseId": "my8mnekona4r3e8",
+      "chapterId": "my8mr9v8wqc8fw7",
+      "sectionId": "my8mq3fw6k6638e",
+      "needsEdit": false,
+      "manualClass": false,
+      "prompt": "Une entreprise standardise la fabrication de ses produits, mais adapte leur conditionnement dans un centre logistique situé près du marché final. Quelle logique domine ?",
+      "options": [
+        "La production postposée, qui reporte certaines opérations de personnalisation au plus près de la commande.",
+        "Le fordisme intégral, qui exige que toutes les opérations soient réalisées dans une seule usine.",
+        "La sous-traitance d'excellence, qui suppose une participation du prestataire à la conception.",
+        "La concentration horizontale, qui regroupe plusieurs entreprises produisant le même bien."
+      ],
+      "correct": 0,
+      "explanation": "La production postposée, ou co-manufacturing, consiste à standardiser les opérations en amont et à personnaliser les produits au plus près de la commande, notamment par le conditionnement ou le co-packing."
+    },
+    {
+      "id": "my8nhwj01hd7a9x",
+      "type": "mcq",
+      "courseId": "my8mnekona4r3e8",
+      "chapterId": "my8mrpcljfn8tlr",
+      "sectionId": "my8mq3fw6k6638e",
+      "needsEdit": false,
+      "manualClass": false,
+      "prompt": "Une entreprise propose un service nécessitant une participation opérationnelle importante du client et un contrôle étroit de celui-ci sur sa conception. Quelle conséquence spatiale est la plus cohérente ?",
+      "options": [
+        "La proximité devient inutile puisque les services sont essentiellement immatériels.",
+        "L'entreprise privilégie nécessairement une périphérie à faibles coûts fonciers.",
+        "La proximité avec les clients devient importante et peut favoriser une localisation métropolitaine.",
+        "Le service doit être intégré à une usine pour limiter les coûts de transaction."
+      ],
+      "correct": 2,
+      "explanation": "Lorsque la coproduction et le copilotage sont tous deux élevés, les interactions entre prestataire et client deviennent importantes. Les métropoles peuvent alors être favorisées grâce à leur clientèle spécialisée et à leurs réseaux d'interactions."
+    },
+    {
+      "id": "my8nirjg2iqub9p",
+      "type": "mcq",
+      "courseId": "my8mnekona4r3e8",
+      "chapterId": "my8mrpcljfn8tlr",
+      "sectionId": "my8mq3fw6k6638e",
+      "needsEdit": false,
+      "manualClass": false,
+      "prompt": "ourquoi les services B2B spécialisés présentent-ils généralement une concentration spatiale plus importante que les services B2C courants ?",
+      "options": [
+        "Parce que les services B2B sont systématiquement publics et non marchands.",
+        "Parce qu'ils recherchent les fonctions de commandement, les compétences qualifiées et les réseaux professionnels concentrés dans les métropoles.",
+        "Parce que les services B2C ne dépendent jamais de la répartition du pouvoir d'achat.",
+        "Parce que les services B2B nécessitent obligatoirement une production matérielle."
+      ],
+      "correct": 1,
+      "explanation": "Les services spécialisés aux entreprises recherchent généralement les métropoles, où se concentrent les fonctions de commandement, les travailleurs qualifiés et les réseaux professionnels. Les activités B2C suivent davantage la population et son pouvoir d'achat."
+    },
+    {
+      "id": "my8njpakmxbmp3o",
+      "type": "mcq",
+      "courseId": "my8mnekona4r3e8",
+      "chapterId": "my8mqh98o05cail",
+      "sectionId": "my8mq3fw6k6638e",
+      "needsEdit": false,
+      "manualClass": false,
+      "prompt": "Dans un pays, l'emploi industriel diminue fortement alors que le volume de production industrielle augmente. Quelle conclusion est la plus pertinente ?",
+      "options": [
+        "Le pays connaît nécessairement une désindustrialisation absolue de sa production.",
+        "La baisse de l'emploi prouve que les délocalisations expliquent l'ensemble des transformations.",
+        "La progression de la production interdit de parler de désindustrialisation sous quelque forme que ce soit.",
+        "Le pays peut connaître une désindustrialisation de l'emploi sans recul du volume produit, notamment sous l'effet des gains de productivité et de l'externalisation."
+      ],
+      "correct": 3,
+      "explanation": "Il faut distinguer l'évolution de l'emploi industriel, le poids relatif de l'industrie et le volume de production. Les gains de productivité, l'automatisation, l'externalisation et les restructurations peuvent réduire l'emploi sans diminution équivalente de la production."
+    },
+    {
+      "id": "my8nkddvyyihd4e",
+      "type": "mcq",
+      "courseId": "my8mnekona4r3e8",
+      "chapterId": "my8mqh98o05cail",
+      "sectionId": "my8mq3fw6k6638e",
+      "needsEdit": false,
+      "manualClass": false,
+      "prompt": "Une activité de nettoyage est réalisée par des salariés directement employés par une usine. L'entreprise confie ensuite cette activité à un prestataire extérieur. Quelle conséquence statistique est possible ?",
+      "options": [
+        "L'activité peut passer de l'industrie au tertiaire sans modification fondamentale du service réalisé.",
+        "L'activité reste nécessairement industrielle puisque son bénéficiaire est une usine.",
+        "Le prestataire devient automatiquement un établissement de l'entreprise industrielle.",
+        "L'activité doit désormais être classée dans les industries manufacturières."
+      ],
+      "correct": 0,
+      "explanation": "Le classement dépend notamment de l'organisation de l'activité. Une fonction réalisée en interne peut être comptabilisée dans l'industrie, tandis que son externalisation peut entraîner son classement dans les services."
+    },
+    {
+      "id": "my8nl6k5ubbiyty",
+      "type": "mcq",
+      "courseId": "my8mnekona4r3e8",
+      "chapterId": "my8msdrwcftfmhl",
+      "sectionId": "my8ms09ohh3y880",
+      "needsEdit": false,
+      "manualClass": false,
+      "prompt": "Une entreprise cherche à réduire ses stocks en synchronisant les approvisionnements, la production et les livraisons. Quel raisonnement correspond le mieux à cette stratégie ?",
+      "options": [
+        "Augmenter systématiquement les stocks afin d'éviter toute dépendance entre les établissements.",
+        "Concentrer toutes les opérations dans un même établissement, indépendamment des coûts.",
+        "Coordonner les flux matériels et informationnels pour approvisionner au moment nécessaire.",
+        "Supprimer les activités de soutien afin de ne conserver que les activités principales."
+      ],
+      "correct": 2,
+      "explanation": "Le supply chain management vise à synchroniser les flux et à coordonner les acteurs de la chaîne. Le juste-à-temps cherche à éviter à la fois les stocks excessifs et les ruptures d'approvisionnement."
+    },
+    {
+      "id": "my8nmj53idvuslc",
+      "type": "mcq",
+      "courseId": "my8mnekona4r3e8",
+      "chapterId": "my8mstm4nydiq2e",
+      "sectionId": "my8ms09ohh3y880",
+      "needsEdit": false,
+      "manualClass": false,
+      "prompt": "Pourquoi la conteneurisation peut-elle renforcer la concentration des activités logistiques dans certains ports plutôt que favoriser une répartition uniforme des flux ?",
+      "options": [
+        "Elle supprime l'importance des infrastructures terrestres et des arrière-pays.",
+        "Elle facilite les transferts entre modes de transport et avantage les ports disposant de connexions multimodales performantes.",
+        "Elle rend les petits ports systématiquement plus compétitifs que les grandes interfaces maritimes.",
+        "Elle entraîne la disparition des activités industrielles situées dans les espaces portuaires."
+      ],
+      "correct": 1,
+      "explanation": "La conteneurisation facilite le passage d'un mode de transport à un autre. Elle renforce particulièrement les ports bien connectés à de vastes hinterlands, capables d'attirer des plateformes logistiques, des entrepôts et des industries."
+    },
+    {
+      "id": "my8npp8sxo5y17z",
+      "type": "mcq",
+      "courseId": "my8mnekona4r3e8",
+      "chapterId": "my8mstm4nydiq2e",
+      "sectionId": "my8ms09ohh3y880",
+      "needsEdit": false,
+      "manualClass": false,
+      "prompt": "Deux ports présentent un trafic annuel comparable en EVP. Pourquoi leur puissance économique peut-elle néanmoins être très différente ?",
+      "options": [
+        "Parce que les EVP mesurent directement la valeur ajoutée industrielle produite dans les ports.",
+        "Parce que le trafic maritime détermine à lui seul la hiérarchie économique portuaire.",
+        "Parce que les infrastructures terrestres n'interviennent que dans les ports de faible dimension.",
+        "Parce que la connectivité, l'hinterland, les activités logistiques et industrielles et la gouvernance influencent également leur puissance."
+      ],
+      "correct": 3,
+      "explanation": "La performance portuaire ne se limite pas aux tonnes ou aux EVP. Elle dépend aussi des connexions maritimes et terrestres, de la valeur ajoutée logistique et industrielle, des infrastructures et de la gouvernance."
+    },
+    {
+      "id": "my8nqo10tkvvpqn",
+      "type": "mcq",
+      "courseId": "my8mnekona4r3e8",
+      "chapterId": "my8mstm4nydiq2e",
+      "sectionId": "my8ms09ohh3y880",
+      "needsEdit": false,
+      "manualClass": false,
+      "prompt": "Pourquoi le port de Liège peut-il chercher à capter une partie des flux transitant par Anvers et Rotterdam sans nécessairement entrer dans une concurrence frontale avec ces ports ?",
+      "options": [
+        "Parce qu'il peut jouer un rôle complémentaire dans l'acheminement des flux vers l'intérieur du continent.",
+        "Parce qu'il dispose nécessairement d'une connectivité maritime supérieure aux ports littoraux.",
+        "Parce que la conteneurisation a supprimé toute hiérarchie entre ports maritimes et intérieurs.",
+        "Parce que les hinterlands des ports maritimes ne dépassent jamais leurs régions littorales."
+      ],
+      "correct": 0,
+      "explanation": "L'enjeu pour Liège et la Wallonie consiste à capter une partie des flux des ports d'Anvers et de Rotterdam en complémentarité avec ceux-ci. Cette stratégie repose sur les connexions intérieures, notamment fluviales, ferroviaires et routières, malgré la concurrence de l'axe rhénan et de Duisburg."
+    },
+    {
+      "id": "my8nrthf9ae5k3c",
+      "type": "mcq",
+      "courseId": "my8mnekona4r3e8",
+      "chapterId": "my8mtq7fhzvwgqq",
+      "sectionId": "my8ms09ohh3y880",
+      "needsEdit": false,
+      "manualClass": false,
+      "prompt": "Une enseigne souhaite développer rapidement son réseau commercial tout en transférant une partie des investissements et des risques d'exploitation à des entrepreneurs locaux. Quel modèle correspond le mieux à cet objectif ?",
+      "options": [
+        "Le succursalisme, dans lequel les points de vente appartiennent directement à la maison mère.",
+        "L'intégration verticale complète, dans laquelle l'entreprise contrôle toutes les étapes productives.",
+        "La franchise, dans laquelle un exploitant indépendant investit et utilise le concept d'une enseigne selon un contrat.",
+        "La sous-traitance d'excellence, dans laquelle un fournisseur participe à la conception des produits."
+      ],
+      "correct": 2,
+      "explanation": "Dans la franchise, le franchiseur fournit notamment la marque, le concept et l'assistance, tandis que le franchisé investit et exploite le point de vente à ses risques. Ce modèle facilite l'expansion rapide du réseau."
+    },
+    {
+      "id": "my8nsp0b8qa289e",
+      "type": "mcq",
+      "courseId": "my8mnekona4r3e8",
+      "chapterId": "my8mtq7fhzvwgqq",
+      "sectionId": "my8ms09ohh3y880",
+      "needsEdit": false,
+      "manualClass": false,
+      "prompt": "Quelle différence organisationnelle explique le mieux la capacité de Zara à renouveler rapidement son offre par rapport au modèle décrit pour H&M ?",
+      "options": [
+        "Zara externalise systématiquement sa conception, tandis que H&M contrôle directement toutes ses usines.",
+        "Zara conserve une intégration plus forte de sa chaîne et exploite rapidement les informations provenant des ventes.",
+        "H&M pratique exclusivement la franchise, tandis que Zara refuse toute implantation internationale.",
+        "Zara privilégie les cycles de production longs, tandis que H&M supprime toute activité de distribution."
+      ],
+      "correct": 1,
+      "explanation": "Zara conserve une intégration relativement forte et utilise les informations remontant des magasins pour adapter rapidement son offre. H&M contrôle surtout la conception et la distribution, tout en externalisant largement la production."
+    },
+    {
+      "id": "my8ntdyztewrpu9",
+      "type": "mcq",
+      "courseId": "my8mnekona4r3e8",
+      "chapterId": "my8mtq7fhzvwgqq",
+      "sectionId": "my8ms09ohh3y880",
+      "needsEdit": false,
+      "manualClass": false,
+      "prompt": "Une enseigne souhaite pénétrer un marché étranger déjà fortement saturé, où les emplacements commerciaux sont coûteux et les concurrents nombreux. Quelle stratégie correspond le mieux à la logique des fenêtres d'opportunité ?",
+      "options": [
+        "Créer systématiquement un réseau entièrement nouveau dans les petites villes.",
+        "Attendre que la concurrence disparaisse spontanément avant de s'implanter.",
+        "Reproduire exactement la stratégie utilisée lors de l'ouverture initiale du marché.",
+        "Privilégier éventuellement l'acquisition d'acteurs déjà implantés."
+      ],
+      "correct": 3,
+      "explanation": "Lors de la fermeture progressive d'une fenêtre d'opportunité, la saturation du marché et le coût de l'immobilier rendent les nouvelles implantations plus difficiles. L'acquisition d'entreprises existantes peut alors devenir une stratégie privilégiée."
+    },
+    {
+      "id": "my8ntwqj0hfy28p",
+      "type": "mcq",
+      "courseId": "my8mnekona4r3e8",
+      "chapterId": "my8mtq7fhzvwgqq",
+      "sectionId": "my8ms09ohh3y880",
+      "needsEdit": false,
+      "manualClass": false,
+      "prompt": "Une grande entreprise maintient des implantations historiques malgré l'apparition de territoires potentiellement plus avantageux. Quelle explication est la plus cohérente avec l'approche évolutionniste ?",
+      "options": [
+        "Ses choix dépendent de compétences, d'investissements et de réseaux accumulés, ce qui crée une dépendance au sentier.",
+        "Une entreprise rationnelle modifie immédiatement toutes ses implantations dès qu'un coût local augmente.",
+        "Les localisations industrielles sont déterminées exclusivement par les conditions naturelles.",
+        "La mondialisation supprime les effets de l'histoire des entreprises sur leurs décisions."
+      ],
+      "correct": 0,
+      "explanation": "L'approche évolutionniste souligne l'importance de l'histoire des firmes, des compétences accumulées et des réseaux. Cette dépendance au sentier explique pourquoi les grandes entreprises présentent une certaine inertie stratégique et spatiale."
+    },
+    {
+      "id": "my8nuno3ukdbm22",
+      "type": "mcq",
+      "courseId": "my8mnekona4r3e8",
+      "chapterId": "my8mu5h009aim04",
+      "sectionId": "my8ms09ohh3y880",
+      "needsEdit": false,
+      "manualClass": false,
+      "prompt": "Une entreprise acquiert un concurrent étranger et prend durablement le contrôle de ses établissements. Comment caractériser cette opération ?",
+      "options": [
+        "Une croissance interne accompagnée d'une simple exportation.",
+        "Une externalisation sans investissement direct.",
+        "Une croissance externe pouvant constituer un investissement direct étranger.",
+        "Une production postposée réalisée sur un nouveau marché."
+      ],
+      "correct": 2,
+      "explanation": "La croissance externe repose notamment sur les fusions et acquisitions. Lorsqu'un investissement permet de prendre durablement le contrôle d'une activité située à l'étranger, il correspond à un investissement direct étranger."
+    },
+    {
+      "id": "my8nvowjrhsmd9z",
+      "type": "mcq",
+      "courseId": "my8mnekona4r3e8",
+      "chapterId": "my8muop0hjk7e9k",
+      "sectionId": "my8muf6ld4kpfb2",
+      "needsEdit": false,
+      "manualClass": false,
+      "prompt": "Pourquoi le passage d'un système de production industriel traditionnel à un système globalisé peut-il favoriser la concentration des activités d'innovation dans les métropoles ?",
+      "options": [
+        "Parce que la globalisation impose le regroupement de toutes les usines dans les centres-villes.",
+        "Parce que l'innovation devient indépendante des connaissances scientifiques et des compétences humaines.",
+        "Parce que les métropoles disposent nécessairement des coûts fonciers les plus faibles.",
+        "Parce que les interactions entre recherche, production et marché renforcent l'intérêt des territoires concentrant compétences et réseaux scientifiques."
+      ],
+      "correct": 3,
+      "explanation": "Dans le système globalisé, les relations entre recherche, production et marché deviennent plus interactives. Les territoires disposant de compétences scientifiques, technologiques et de réseaux d'innovation attirent davantage les fonctions à haute valeur ajoutée."
+    },
+    {
+      "id": "my8nws4z1xwl80k",
+      "type": "mcq",
+      "courseId": "my8mnekona4r3e8",
+      "chapterId": "my8mv044vcf9tyu",
+      "sectionId": "my8muf6ld4kpfb2",
+      "needsEdit": false,
+      "manualClass": false,
+      "prompt": "Une entreprise transfère son usine d'une grande ville vers une périphérie située dans le même pays. Pourquoi serait-il incorrect de qualifier automatiquement cette opération de délocalisation ?",
+      "options": [
+        "Parce qu'une délocalisation suppose nécessairement une fermeture définitive de l'entreprise.",
+        "Parce que le déplacement vers une périphérie nationale relève plutôt de l'exurbanisation, alors que la délocalisation implique un transfert vers l'étranger.",
+        "Parce que l'exurbanisation concerne exclusivement les services aux particuliers.",
+        "Parce que toute modification d'implantation nationale constitue une internationalisation."
+      ],
+      "correct": 1,
+      "explanation": "La synthèse distingue la délocalisation, qui correspond à un transfert d'activité vers l'étranger, de l'exurbanisation, qui désigne un déplacement vers la périphérie à l'intérieur d'un même pays."
+    },
+    {
+      "id": "my8nxdusixklq5y",
+      "type": "mcq",
+      "courseId": "my8mnekona4r3e8",
+      "chapterId": "my8mv044vcf9tyu",
+      "sectionId": "my8muf6ld4kpfb2",
+      "needsEdit": false,
+      "manualClass": false,
+      "prompt": "Quelle proposition distingue correctement internationalisation, transnationalisation et globalisation ?",
+      "options": [
+        "L'internationalisation développe les échanges entre pays ; la transnationalisation renforce les implantations étrangères des firmes ; la globalisation organise des réseaux mondiaux intégrés.",
+        "L'internationalisation implique nécessairement une finance mondialisée ; la transnationalisation concerne uniquement les services ; la globalisation correspond au retour des productions nationales.",
+        "L'internationalisation suppose la disparition des frontières ; la transnationalisation supprime les multinationales ; la globalisation réduit les échanges internationaux.",
+        "Les trois notions désignent exactement le même processus, sans différence organisationnelle."
+      ],
+      "correct": 0,
+      "explanation": "L'internationalisation repose principalement sur le développement des échanges, la transnationalisation sur l'expansion des firmes multinationales et des IDE, et la globalisation sur l'intégration des réseaux mondiaux de production, d'information et de finance."
+    },
+    {
+      "id": "my8ny5wqenbgtfy",
+      "type": "mcq",
+      "courseId": "my8mnekona4r3e8",
+      "chapterId": "my8mqh98o05cail",
+      "sectionId": "my8mq3fw6k6638e",
+      "needsEdit": false,
+      "manualClass": false,
+      "prompt": "Pourquoi la tertiarisation de l'emploi ne permet-elle pas, à elle seule, de conclure que l'industrie a perdu son importance économique ?",
+      "options": [
+        "Parce que tous les services sont directement comptabilisés dans la production manufacturière.",
+        "Parce que l'emploi industriel augmente nécessairement lorsque l'emploi tertiaire progresse.",
+        "Parce qu'une partie des services reste indispensable à la production industrielle et que l'externalisation modifie les classements statistiques.",
+        "Parce que les services ne participent pas à la création de valeur ajoutée."
+      ],
+      "correct": 0,
+      "explanation": "L'approche néo-industrielle souligne les interdépendances entre industrie et services. La recherche, la maintenance, la logistique ou la commercialisation peuvent être classées dans le tertiaire tout en restant essentielles au fonctionnement industriel."
+    },
+    {
+      "id": "my8nyvqzmd4ekkz",
+      "type": "mcq",
+      "courseId": "my8mnekona4r3e8",
+      "chapterId": "my8muop0hjk7e9k",
+      "sectionId": "my8muf6ld4kpfb2",
+      "needsEdit": false,
+      "manualClass": false,
+      "prompt": "Une innovation transforme profondément un marché et fragilise les territoires spécialisés dans une technologie devenue moins compétitive. Quelle interprétation est la plus pertinente ?",
+      "options": [
+        "L'innovation améliore nécessairement la situation de tous les territoires.",
+        "Une innovation de rupture peut redistribuer les avantages économiques entre entreprises et territoires.",
+        "Une innovation de rupture concerne exclusivement les procédés de fabrication.",
+        "Les territoires spécialisés dans les anciennes technologies se reconvertissent automatiquement."
+      ],
+      "correct": 1,
+      "explanation": "Une innovation de rupture transforme les marchés, les comportements ou les méthodes de production. Elle peut favoriser de nouveaux acteurs et territoires tout en fragilisant ceux qui dépendent des technologies antérieures."
+    },
+    {
+      "id": "my8o0ygbdqpd6n1",
+      "type": "mcq",
+      "courseId": "my8mnekona4r3e8",
+      "chapterId": "my8mv044vcf9tyu",
+      "sectionId": "my8muf6ld4kpfb2",
+      "needsEdit": false,
+      "manualClass": false,
+      "prompt": "Comment la globalisation financière peut-elle indirectement modifier la géographie des activités économiques ?",
+      "options": [
+        "En supprimant toute influence des actionnaires sur les décisions des entreprises.",
+        "En obligeant les entreprises à conserver toutes leurs fonctions dans leur pays d'origine.",
+        "En rendant les investissements industriels indépendants des stratégies de rentabilité.",
+        "En renforçant la pression sur les dirigeants, ce qui peut encourager restructurations, externalisations et délocalisations."
+      ],
+      "correct": 3,
+      "explanation": "La globalisation financière accroît la mobilité des capitaux et la pression des actionnaires sur les dirigeants. Elle peut favoriser le recentrage des entreprises, les restructurations, l'externalisation et certaines délocalisations."
+    },
+    {
+      "id": "my8o1k7m9qe98h6",
+      "type": "mcq",
+      "courseId": "my8mnekona4r3e8",
+      "chapterId": "my8mw1d0g6kvwn4",
+      "sectionId": "my8mvgc3o5he1jj",
+      "needsEdit": false,
+      "manualClass": false,
+      "prompt": "Pourquoi la succession des cycles de Kondratieff ne provoque-t-elle pas une disparition immédiate des anciennes régions industrielles ?",
+      "options": [
+        "Parce que les investissements, les infrastructures et les compétences accumulées créent une inertie territoriale.",
+        "Parce que chaque cycle technologique utilise exactement les mêmes ressources et infrastructures.",
+        "Parce que les innovations ne modifient jamais les facteurs de localisation.",
+        "Parce que les anciennes régions industrielles disposent systématiquement des technologies les plus récentes."
+      ],
+      "correct": 0,
+      "explanation": "Les investissements déjà réalisés, les infrastructures, les qualifications et les réseaux de fournisseurs créent une inertie industrielle. Les localisations anciennes peuvent donc se maintenir malgré l'évolution des avantages comparatifs"
+    },
+    {
+      "id": "my8o2c972n2zua7",
+      "type": "mcq",
+      "courseId": "my8mnekona4r3e8",
+      "chapterId": "my8mw1d0g6kvwn4",
+      "sectionId": "my8mvgc3o5he1jj",
+      "needsEdit": false,
+      "manualClass": false,
+      "prompt": "Quel enchaînement correspond le mieux à l'évolution des localisations industrielles présentée à travers les cycles de Kondratieff ?",
+      "options": [
+        "Informatique et technopoles, puis charbon et sidérurgie, puis machine à vapeur et textile.",
+        "Pétrochimie et automobile, puis machine à vapeur, puis informatique et télécommunications.",
+        "achine à vapeur et textile, puis chemin de fer et sidérurgie, puis électricité et chimie, puis pétrochimie et automobile, puis technologies de l'information.",
+        "Sidérurgie et chemin de fer, puis informatique, puis textile, puis automobile."
+      ],
+      "correct": 2,
+      "explanation": "La synthèse présente une succession de cycles associés à des innovations dominantes : vapeur et textile, chemin de fer et sidérurgie, électricité et chimie, pétrochimie et automobile, puis informatique et télécommunications. Chaque cycle favorise certains territoires."
+    },
+    {
+      "id": "my8o38urk4w4sl5",
+      "type": "mcq",
+      "courseId": "my8mnekona4r3e8",
+      "chapterId": "my8mw1d0g6kvwn4",
+      "sectionId": "my8mvgc3o5he1jj",
+      "needsEdit": false,
+      "manualClass": false,
+      "prompt": "Pourquoi le développement des réseaux électriques et énergétiques a-t-il transformé les contraintes de localisation industrielle sans les supprimer totalement ?",
+      "options": [
+        "Parce que toutes les industries ont cessé de dépendre des prix de l'énergie.",
+        "Parce que les entreprises ont pu davantage s'éloigner des sources d'énergie, tout en restant sensibles aux coûts et à la sécurité d'approvisionnement.",
+        "Parce que l'électricité impose une localisation systématique dans les bassins charbonniers.",
+        "Parce que les tensions géopolitiques ne concernent plus les entreprises industrielles."
+      ],
+      "correct": 1,
+      "explanation": "Le développement de l'électricité, du gaz et des réseaux énergétiques a réduit la nécessité de s'implanter directement près des ressources. Toutefois, les prix de l'énergie, la sécurité des approvisionnements et les tensions géopolitiques restent des facteurs de localisation."
+    },
+    {
+      "id": "my8o3zmz9aka4k6",
+      "type": "mcq",
+      "courseId": "my8mnekona4r3e8",
+      "chapterId": "my8mw9n0d57pnn3",
+      "sectionId": "my8mvgc3o5he1jj",
+      "needsEdit": false,
+      "manualClass": false,
+      "prompt": "Quel mécanisme permet au régime d'accumulation fordiste d'articuler production et consommation de masse ?",
+      "options": [
+        "Une diminution permanente des salaires pour réduire la demande intérieure.",
+        "Une production exclusivement personnalisée répondant à une demande instable.",
+        "Une externalisation généralisée de toutes les fonctions industrielles.",
+        "Des gains de productivité associés à une progression des salaires soutenant la consommation de masse."
+      ],
+      "correct": 3,
+      "explanation": "Le fordisme repose notamment sur la production standardisée de masse, les gains de productivité et la progression des salaires. Cette articulation contribue à soutenir la demande et la croissance économique."
+    },
+    {
+      "id": "my8o4t03pu11bmp",
+      "type": "mcq",
+      "courseId": "my8mnekona4r3e8",
+      "chapterId": "my8mw9n0d57pnn3",
+      "sectionId": "my8mvgc3o5he1jj",
+      "needsEdit": false,
+      "manualClass": false,
+      "prompt": "Une entreprise remplace une production standardisée en grandes séries par des séries plus courtes, des équipements programmables et une organisation en réseau. Quelle interprétation est la plus pertinente ?",
+      "options": [
+        "Elle adopte des caractéristiques post-fordistes fondées sur la flexibilité technique, productive et organisationnelle.",
+        "Elle revient au fordisme classique en renforçant nécessairement la rigidité de la production.",
+        "Elle abandonne toute forme d'organisation industrielle au profit d'une économie exclusivement tertiaire.",
+        "Elle supprime automatiquement les relations de sous-traitance entre entreprises."
+      ],
+      "correct": 0,
+      "explanation": "Le post-fordisme se caractérise notamment par une production plus différenciée, des séries plus courtes, des outils flexibles, des réseaux d'entreprises et une organisation moins rigide."
+    },
+    {
+      "id": "my8o5j103xm51so",
+      "type": "mcq",
+      "courseId": "my8mnekona4r3e8",
+      "chapterId": "my8mwmr0ibkz6ad",
+      "sectionId": "my8mvgc3o5he1jj",
+      "needsEdit": false,
+      "manualClass": false,
+      "prompt": "Plusieurs entreprises du même secteur se regroupent dans un territoire et bénéficient d'une main-d'œuvre spécialisée, de fournisseurs communs et d'une réputation collective. De quel avantage s'agit-il principalement ?",
+      "options": [
+        "Une économie d'urbanisation, liée exclusivement à la diversité des activités urbaines.",
+        "Une économie d'échelle interne, liée uniquement à l'augmentation de la production d'une entreprise.",
+        "Une économie de localisation, liée à la concentration spatiale d'activités similaires.",
+        "Une déséconomie d'agglomération, liée à l'augmentation des nuisances."
+      ],
+      "correct": 2,
+      "explanation": "Les économies de localisation proviennent de la concentration d'entreprises similaires, qui peuvent partager un marché du travail spécialisé, des fournisseurs et une réputation sectorielle."
+    },
+    {
+      "id": "my8o6rcrt5m67yv",
+      "type": "mcq",
+      "courseId": "my8mnekona4r3e8",
+      "chapterId": "my8mwmr0ibkz6ad",
+      "sectionId": "my8mvgc3o5he1jj",
+      "needsEdit": false,
+      "manualClass": true,
+      "prompt": "Pourquoi une métropole diversifiée peut-elle attirer des entreprises appartenant à des secteurs très différents ?",
+      "options": [
+        "arce que les économies de localisation exigent la présence d'une seule branche industrielle.",
+        "Parce que les économies d'urbanisation reposent sur la diversité des activités, les infrastructures et l'étendue du marché.",
+        "Parce que la concentration urbaine élimine systématiquement les coûts fonciers et la congestion.",
+        "Parce que les économies d'échelle internes dépendent exclusivement de la taille de la population urbaine."
+      ],
+      "correct": 1,
+      "explanation": "Les économies d'urbanisation découlent de la diversité économique, de la taille du marché, des infrastructures et des services disponibles dans les grandes villes. Elles peuvent bénéficier à des entreprises de secteurs différents."
+    },
+    {
+      "id": "my8o7ja3u0t10c8",
+      "type": "mcq",
+      "courseId": "my8mnekona4r3e8",
+      "chapterId": "my8mwmr0ibkz6ad",
+      "sectionId": "my8mvgc3o5he1jj",
+      "needsEdit": false,
+      "manualClass": false,
+      "prompt": "Dans la logique cœur-périphérie de Krugman, pourquoi une baisse des coûts de transport peut-elle paradoxalement renforcer la concentration géographique de la production ?",
+      "options": [
+        "Parce qu'elle oblige les entreprises à installer une usine dans chaque marché régional.",
+        "Parce qu'elle supprime les économies d'échelle et favorise les petits établissements isolés.",
+        "Parce qu'elle empêche les entreprises du centre de desservir les marchés périphériques.",
+        "Parce qu'elle permet de concentrer la production dans quelques pôles bénéficiant d'économies d'échelle tout en desservant les périphéries."
+      ],
+      "correct": 3,
+      "explanation": "Lorsque les coûts de transport sont faibles et les économies d'échelle importantes, les entreprises peuvent concentrer leur production dans une région centrale et approvisionner les autres marchés. Cette dynamique peut renforcer cumulativement l'attractivité du centre."
+    },
+    {
+      "id": "my8o84mji5bq9gk",
+      "type": "mcq",
+      "courseId": "my8mnekona4r3e8",
+      "chapterId": "my8mwmr0ibkz6ad",
+      "sectionId": "my8mvgc3o5he1jj",
+      "needsEdit": false,
+      "manualClass": false,
+      "prompt": "Une région industrielle bénéficie d'une forte concentration d'entreprises, mais les loyers, les coûts fonciers et la congestion augmentent fortement. Quel mécanisme apparaît ?",
+      "options": [
+        "Des déséconomies d'agglomération susceptibles de réduire les avantages de la concentration.",
+        "Une économie de localisation supplémentaire qui réduit automatiquement tous les coûts.",
+        "Une disparition des externalités négatives grâce à la densité économique.",
+        "Une économie d'échelle interne indépendante des conditions territoriales."
+      ],
+      "correct": 0,
+      "explanation": "La concentration peut produire des externalités positives, mais aussi des déséconomies liées à la congestion, à la hausse des coûts fonciers et aux nuisances. Ces effets peuvent limiter l'attractivité d'un territoire."
+    },
+    {
+      "id": "my8o8x6rtw46aud",
+      "type": "mcq",
+      "courseId": "my8mnekona4r3e8",
+      "chapterId": "my8mxo2jpnkymbd",
+      "sectionId": "my8mwx30dl80fc3",
+      "needsEdit": false,
+      "manualClass": false,
+      "prompt": "Une entreprise importe des composants dans une zone franche, les assemble et réexporte les produits finis. Quel avantage explique principalement l'intérêt du dispositif ?",
+      "options": [
+        "L'interdiction de toute activité industrielle extérieure à la zone.",
+        "La suppression automatique de tous les impôts de l'entreprise dans le monde.",
+        "Un régime douanier dérogatoire permettant notamment de suspendre certains droits sur les marchandises destinées à être réexportées.",
+        "L'obligation de vendre tous les produits sur le marché intérieur."
+      ],
+      "correct": 2,
+      "explanation": "Les zones franches peuvent permettre l'importation, la transformation et la réexportation de marchandises sous un régime douanier particulier. Lorsque les produits sont mis sur le marché national, les droits et taxes applicables doivent normalement être acquittés."
+    },
+    {
+      "id": "my8o9geleoduijo",
+      "type": "mcq",
+      "courseId": "my8mnekona4r3e8",
+      "chapterId": "my8mxo2jpnkymbd",
+      "sectionId": "my8mwx30dl80fc3",
+      "needsEdit": false,
+      "manualClass": false,
+      "prompt": "Pourquoi une zone franche située près d'un grand port ou d'un aéroport peut-elle présenter un avantage particulier ?",
+      "options": [
+        "Parce que les entreprises y deviennent indépendantes des réseaux commerciaux internationaux.",
+        "Parce qu'elle combine des avantages réglementaires avec une bonne connexion aux flux internationaux de marchandises.",
+        "Parce que les infrastructures de transport remplacent entièrement les besoins de main-d'œuvre.",
+        "Parce que la proximité d'une interface garantit automatiquement des transferts technologiques vers l'économie locale."
+      ],
+      "correct": 1,
+      "explanation": "Les zones franches privilégient fréquemment les ports, les aéroports et les grands axes de transport. Leur rôle d'interface facilite l'insertion des entreprises dans les chaînes internationales de production et de distribution."
+    },
+    {
+      "id": "my8oa28j5kynuwd",
+      "type": "mcq",
+      "courseId": "my8mnekona4r3e8",
+      "chapterId": "my8mxd3gn20g1j0",
+      "sectionId": "my8mwx30dl80fc3",
+      "needsEdit": false,
+      "manualClass": false,
+      "prompt": "Une zone franche attire de nombreuses entreprises étrangères, mais celles-ci importent presque tous leurs intrants et entretiennent très peu de relations avec les fournisseurs locaux. Quel risque domin",
+      "options": [
+        "Une intégration territoriale excessive entraînant la disparition des échanges internationaux.",
+        "Une augmentation automatique des transferts technologiques vers toutes les entreprises nationales.",
+        "Une diversification industrielle garantie par la présence de capitaux étrangers.",
+        "Un effet d'enclave limitant les retombées locales et renforçant la vulnérabilité aux départs d'entreprises."
+      ],
+      "correct": 3,
+      "explanation": "Une zone franche peu intégrée à son territoire peut fonctionner comme une enclave. L'absence de relations avec les fournisseurs locaux limite les effets d'entraînement et accroît la vulnérabilité aux délocalisations."
+    },
+    {
+      "id": "my8oaofejwhb8cr",
+      "type": "mcq",
+      "courseId": "my8mnekona4r3e8",
+      "chapterId": "my8myqot2b82jd5",
+      "sectionId": "my8mwx30dl80fc3",
+      "needsEdit": false,
+      "manualClass": false,
+      "prompt": "Quelle évolution caractérise le mieux la stratégie de développement de Taïwan présentée dans la synthèse ?",
+      "options": [
+        "Un passage d'une économie agricole vers des industries exportatrices intensives en travail, puis vers des activités technologiques à plus forte valeur ajoutée.",
+        "Un abandon immédiat de l'industrie manufacturière au profit exclusif des services financiers.",
+        "Une spécialisation durable dans les productions textiles sans diversification technologique.",
+        "Une industrialisation fondée uniquement sur l'exploitation de ressources minières locales."
+      ],
+      "correct": 0,
+      "explanation": "Taïwan illustre une stratégie de montée en gamme : développement initial à partir de l'agriculture, essor des industries exportatrices intensives en main-d'œuvre, puis développement de parcs scientifiques et d'activités de haute technologie."
+    },
+    {
+      "id": "my8obd3fvbreojo",
+      "type": "mcq",
+      "courseId": "my8mnekona4r3e8",
+      "chapterId": "my8myqot2b82jd5",
+      "sectionId": "my8mwx30dl80fc3",
+      "needsEdit": false,
+      "manualClass": false,
+      "prompt": "Pourquoi l'industrialisation asiatique s'est-elle accompagnée de déplacements successifs de certaines productions vers de nouveaux pays ?",
+      "options": [
+        "Parce que toutes les activités industrielles recherchent toujours les territoires où les salaires sont les plus élevés.",
+        "Parce que la montée en gamme industrielle empêche toute spécialisation technologique.",
+        "Parce que l'augmentation des salaires et la transformation des avantages comparatifs favorisent le transfert des productions standardisées vers des territoires moins coûteux.",
+        "Parce que les entreprises japonaises ont définitivement abandonné toute activité industrielle."
+      ],
+      "correct": 2,
+      "explanation": "L'industrialisation asiatique s'est diffusée progressivement du Japon vers les nouveaux pays industrialisés, puis vers la Chine et d'autres pays. Lorsque les économies montent en gamme et que les salaires augmentent, certaines productions intensives en travail peuvent être transférées vers des territoires moins coûteux."
+    },
+    {
+      "id": "my8oc7u2x0r6byx",
+      "type": "mcq",
+      "courseId": "my8mnekona4r3e8",
+      "chapterId": "my8myqot2b82jd5",
+      "sectionId": "my8mwx30dl80fc3",
+      "needsEdit": false,
+      "manualClass": false,
+      "prompt": "Un gouvernement crée une zone franche bénéficiant d'avantages fiscaux importants. Pourquoi cette mesure ne garantit-elle pas, à elle seule, un développement territorial durable ?",
+      "options": [
+        "Parce que les zones franches ne peuvent accueillir que des activités commerciales.",
+        "Parce que les effets de développement dépendent aussi des liens avec l'économie locale, de la formation, des infrastructures et de la diffusion technologique.",
+        "Parce que toute entreprise installée en zone franche doit nécessairement quitter le territoire après quelques années.",
+        "Parce que les avantages fiscaux interdisent automatiquement la création d'emplois industriels."
+      ],
+      "correct": 1,
+      "explanation": "Le succès d'une zone franche dépend de son articulation avec le territoire national. Les relations avec les fournisseurs, la formation, les transferts de technologie, les infrastructures et la diversification économique conditionnent ses retombées durables."
+    },
+    {
+      "id": "my8ocv841w1wdad",
+      "type": "mcq",
+      "courseId": "my8mnekona4r3e8",
+      "chapterId": "my8mrpcljfn8tlr",
+      "sectionId": "my8mq3fw6k6638e",
+      "needsEdit": false,
+      "manualClass": false,
+      "prompt": "Pourquoi la mondialisation peut-elle provoquer simultanément une dispersion internationale des activités productives et une concentration de certaines fonctions dans les métropoles ?",
+      "options": [
+        "Parce que toutes les fonctions économiques présentent les mêmes besoins de localisation.",
+        "Parce que les activités standardisées nécessitent systématiquement une proximité avec les universités.",
+        "Parce que la baisse des coûts de transport entraîne nécessairement une répartition uniforme des activité",
+        "Parce que les fonctions standardisables peuvent rechercher des coûts plus faibles, tandis que les fonctions stratégiques privilégient les compétences, les réseaux et les interactions métropolitaines."
+      ],
+      "correct": 3,
+      "explanation": "La mondialisation fragmente les chaînes de valeur. Les fonctions productives standardisables peuvent être dispersées selon les coûts et l'accessibilité, tandis que l'innovation, la direction et les services spécialisés tendent à se concentrer dans les métropoles."
+    },
+    {
+      "id": "my8odowslevirfk",
+      "type": "mcq",
+      "courseId": "my8mnekona4r3e8",
+      "chapterId": "my8mzczg1ok9g2y",
+      "sectionId": "my8mz1nhjqy0hsx",
+      "needsEdit": false,
+      "manualClass": false,
+      "prompt": "Deux anciennes régions industrielles subissent le déclin de leur spécialisation historique. La première développe des activités innovantes et améliore ses connexions logistiques, tandis que la seconde reste dépendante d'un grand employeur. Quelle interprétation correspond le mieux au cours ?",
+      "options": [
+        "Les transformations économiques produisent des trajectoires territoriales différenciées selon les capacités de reconversion, la connectivité et la diversification.",
+        "Les deux régions connaîtront nécessairement une évolution identique puisqu'elles partagent un passé industriel.",
+        "La présence historique d'une grande industrie garantit automatiquement le développement futur.",
+        "Les infrastructures et les qualifications n'interviennent plus dans les trajectoires économiques contemporaines."
+      ],
+      "correct": 0,
+      "explanation": "Les transformations économiques créent des territoires gagnants et perdants. Les capacités de reconversion, les qualifications, la connectivité, les institutions et la diversification influencent les trajectoires régionales. À l'inverse, la dépendance à un grand employeur ou à une spécialisation ancienne peut renforcer la vulnérabilité."
+    },
+    {
+      "id": "my8p457msb9svs8",
+      "type": "open",
+      "courseId": "my8mnekona4r3e8",
+      "chapterId": "my8mqh98o05cail",
+      "sectionId": "my8mq3fw6k6638e",
+      "needsEdit": false,
+      "manualClass": false,
+      "prompt": "Tertiaire industriel definition :",
+      "modelAnswer": "Le tertiaire industriel regroupe les services indispensables au fonctionnement d’une entreprise industrielle : transport, maintenance, nettoyage, comptabilité, recherche, direction ou commercialisation."
+    },
+    {
+      "id": "my8p69tecvbtk3q",
+      "type": "open",
+      "courseId": "my8mnekona4r3e8",
+      "chapterId": "my8mqh98o05cail",
+      "sectionId": "my8mq3fw6k6638e",
+      "needsEdit": false,
+      "manualClass": false,
+      "prompt": "Qu'est ce qu'est la concentration économique et quels sont ces conséquences ?",
+      "modelAnswer": "La concentration économique désigne le regroupement d'activités ou d'entreprises sous un contrôle commun, notamment par fusion ou acquisition. Elle peut entraîner une diminution de l'emploi sans réduction équivalente de la production.\nEn effet, lorsque deux entreprises fusionnent, certaines fonctions peuvent être regroupées afin d'éviter les doublons : administration, comptabilité, direction, logistique ou services commerciaux. La nouvelle organisation peut ainsi produire autant, voire davantage, avec moins de travailleurs.\nLa diminution de l'emploi industriel peut donc résulter de plusieurs mécanismes : gains de productivité, automatisation, externalisation, délocalisation et restructuration des entreprises. Ces mécanismes doivent être distingués d'une diminution réelle du volume de production."
+    },
+    {
+      "id": "my8p79deffihe3p",
+      "type": "open",
+      "courseId": "my8mnekona4r3e8",
+      "chapterId": "my8mqvz8u9nvk6f",
+      "sectionId": "my8mq3fw6k6638e",
+      "needsEdit": false,
+      "manualClass": false,
+      "prompt": "Disjonction fonctionnelle définition ;",
+      "modelAnswer": "La disjonction fonctionnelle est la séparation spatiale des fonctions d’une même entreprise afin d’attribuer à chacune une localisation jugée optimale."
+    },
+    {
+      "id": "my8p8y6akkbp599",
+      "type": "open",
+      "courseId": "my8mnekona4r3e8",
+      "chapterId": "my8mqvz8u9nvk6f",
+      "sectionId": "my8mq3fw6k6638e",
+      "needsEdit": false,
+      "manualClass": false,
+      "prompt": "Quels sont les principales fonction dans une entreprises, la localisation recherché et la logique dominante de chaque fonction ?",
+      "modelAnswer": "Fonction\tLocalisation recherchée\tLogique dominante\nProduction\tSites adaptés aux contraintes techniques, foncières, énergétiques et logistiques\tRéduire les coûts et sécuriser les flux\nInnovation / R-D\tProximité des universités, laboratoires, main-d’œuvre qualifiée\tAccès aux connaissances et aux réseaux\nDirection\tMétropoles, quartiers d’affaires, lieux prestigieux\tCommandement, accessibilité, image\nAdministration\tSouvent proche de la production ou centralisée\tCoordination et contrôle"
+    },
+    {
+      "id": "my8pcepez10kmpr",
+      "type": "open",
+      "courseId": "my8mnekona4r3e8",
+      "chapterId": "my8mr9v8wqc8fw7",
+      "sectionId": "my8mq3fw6k6638e",
+      "needsEdit": false,
+      "manualClass": false,
+      "prompt": "Quels sont les différences entre : travail a façon, sous-traitance, sous-traitance d'excellence, travail intérimaire, production postposée/co-manufacturing et artisanat ?",
+      "modelAnswer": "•\tTravail à façon : le donneur d’ordre fournit la matière et impose une étape précise au sous-traitant.\n•\tSous-traitance proprement dite : le sous-traitant achète les intrants et produit selon un cahier des charges.\n•\tSous-traitance d’excellence : le sous-traitant participe à la conception grâce à une compétence spécifique.\n•\tTravail intérimaire : l’agence est l’employeur, même si le travail est effectué dans l’industrie ; l’emploi est classé dans les services.\n•\tProduction postposée ou co-manufacturing : standardiser en amont et personnaliser au plus près de la commande, notamment par packaging ou co-packing.\n•\tArtisanat : production généralement réalisée en petite série par un entrepreneur indépendant, seul ou avec peu de salariés, reposant sur un savoir-faire personnel ou spécifique et parfois associée à la vente au détail. La frontière avec l’industrie reste imprécise et dépend des critères statistiques retenus."
+    },
+    {
+      "id": "my8pe6hdheysk89",
+      "type": "open",
+      "courseId": "my8mnekona4r3e8",
+      "chapterId": "my8mr9v8wqc8fw7",
+      "sectionId": "my8mq3fw6k6638e",
+      "needsEdit": false,
+      "manualClass": false,
+      "prompt": "Quels sont les avantages et les inconvénients de la fragmentation ?\nEt pourquoi externaliser ?",
+      "modelAnswer": "La fragmentation améliore flexibilité et réactivité, mais déplace les emplois entre secteurs statistiques, augmente les interdépendances et expose les territoires aux effets en cascade d’une fermeture.\n\nUne entreprise choisit de « faire faire » plutôt que de « faire » afin d’accroître sa flexibilité, de réduire certains coûts et de se recentrer sur son cœur de métier. Les fonctions stratégiques, comme la recherche-développement ou la direction commerciale, sont moins facilement externalisées que les fonctions courantes, telles que le nettoyage, l’informatique, les services juridiques ou la logistique. Une externalisation systématique auprès d’un prestataire unique peut toutefois créer une forte interdépendance."
+    },
+    {
+      "id": "my8pgrmplerasmq",
+      "type": "open",
+      "courseId": "my8mnekona4r3e8",
+      "chapterId": "my8mrpcljfn8tlr",
+      "sectionId": "my8mq3fw6k6638e",
+      "needsEdit": false,
+      "manualClass": false,
+      "prompt": "Qu'est ce qu'est le triangle du services ? \nEt quels sont les différentes formes d'industries, quels sont les différents moyen de les classés ?",
+      "modelAnswer": "Triangle du service : un prestataire A transforme une réalité C, possédée ou utilisée par un client ou usager B, à la demande de celui-ci. Le résultat ne constitue pas un bien autonome pouvant circuler indépendamment de son support.\n\nIndustries\tDéfinition / exemple\nExtractives\tPrélèvement de ressources : mines et carrières.\nManufacturières\tTransformation de matières ou produits semi-élaborés en usine.\nÉnergie et eau\tProduction et distribution d’électricité, gaz et eau.\nConstruction / génie civil\tProduction sur chantier, souvent induite par population et investissement.\n\nLes industries peuvent aussi être classées par branche, par position dans la filière ou par contenu technologique. Une filière relie les étapes entre matière première et produit fini ; l’amont est proche des intrants, l’aval du marché final.\nUn service met à disposition une capacité technique ou intellectuelle. Il est souvent immatériel, interactif et consommé au moment de sa production, mais aucun de ces critères n’est absolu. La servuction désigne la production-consommation conjointe du service."
+    },
+    {
+      "id": "my8ph6cqrglcw5s",
+      "type": "open",
+      "courseId": "my8mnekona4r3e8",
+      "chapterId": "my8mrpcljfn8tlr",
+      "sectionId": "my8mq3fw6k6638e",
+      "needsEdit": false,
+      "manualClass": false,
+      "prompt": "Continuum bien-service",
+      "modelAnswer": "la plupart des produits combinent une composante matérielle et une composante de service. Un ordinateur et ses logiciels forment, par exemple, un bien-service complexe, tandis qu’une consultation relève davantage du service pur."
+    },
+    {
+      "id": "my8phntuxv9u6mj",
+      "type": "open",
+      "courseId": "my8mnekona4r3e8",
+      "chapterId": "my8mrpcljfn8tlr",
+      "sectionId": "my8mq3fw6k6638e",
+      "needsEdit": false,
+      "manualClass": false,
+      "prompt": "B2B et B2C",
+      "modelAnswer": "Les activités B2B (business to business) fournissent des biens ou des services à d’autres entreprises. Les activités B2C (business to consumer) s’adressent directement aux consommateurs finaux. Les services B2B, comme la consultance, la logistique ou la comptabilité, sont généralement plus concentrés dans les métropoles et les grands centres économiques. Les activités B2C suivent davantage la répartition de la population et du pouvoir d’achat."
+    },
+    {
+      "id": "my8pivaxczxa9ir",
+      "type": "open",
+      "courseId": "my8mnekona4r3e8",
+      "chapterId": "my8mrpcljfn8tlr",
+      "sectionId": "my8mq3fw6k6638e",
+      "needsEdit": false,
+      "manualClass": false,
+      "prompt": "Qu'est ce qu'est le copilotage et la coproduction, quels en sont les conséquences spatiales ?",
+      "modelAnswer": "Coproduction : participation opérationnelle du client. Copilotage : contrôle exercé par le client sur la conception ou l’exécution du service.\nConséquence spatiale : lorsque la coproduction et le copilotage sont faibles, le prestataire peut être éloigné du client. Lorsque l’un des deux est élevé, la proximité devient plus importante. Lorsqu’ils sont tous les deux élevés, une localisation métropolitaine est souvent favorisée, car elle facilite les interactions et l’accès à une clientèle spécialisée."
+    },
+    {
+      "id": "my8pllxdd6qospr",
+      "type": "open",
+      "courseId": "my8mnekona4r3e8",
+      "chapterId": "my8mrpcljfn8tlr",
+      "sectionId": "my8mq3fw6k6638e",
+      "needsEdit": false,
+      "manualClass": false,
+      "prompt": "Quels sont les distinctions entre : Commerce / autres services, Services aux entreprises / services aux particuliers, Public / privé, Marchand / non marchand, Moteur / induit et Commandement / service ?",
+      "modelAnswer": "Commerce / autres services\tLe commerce gère principalement des flux de marchandises et des stocks.\tLes autres services gèrent principalement des relations entre un prestataire et un client ou usager.\nServices aux entreprises / services aux particuliers\tServices destinés au système productif : consultance, comptabilité, logistique, informatique ou recherche. Ils sont généralement plus concentrés spatialement.\tServices destinés aux consommateurs finaux : commerce de détail, soins personnels ou loisirs. Leur localisation suit davantage la population.\nPublic / privé\tUn service public répond à un besoin d’intérêt général. Il n’est pas nécessairement produit par un organisme public ni fourni gratuitement.\tUn service privé est fourni par un opérateur privé, mais peut éventuellement recevoir un financement public.\nMarchand / non marchand\tUn service marchand est vendu à un prix couvrant au moins ses coûts de production, dans une logique de profit.\tUn service non marchand est fourni gratuitement ou à un prix non économiquement significatif et est financé partiellement ou totalement par des budgets publics.\nMoteur / induit\tUn service moteur stimule le développement et entraîne d’autres activités.\tUn service induit accompagne la croissance de la population ou d’activités déjà présentes.\nCommandement / service\tLe tertiaire de commandement rassemble les fonctions de direction et de décision.\tLe tertiaire de service fournit directement une prestation à une clientèle."
+    },
+    {
+      "id": "my8ppy41opu08nv",
+      "type": "open",
+      "courseId": "my8mnekona4r3e8",
+      "chapterId": "my8mrpcljfn8tlr",
+      "sectionId": "my8mq3fw6k6638e",
+      "needsEdit": false,
+      "manualClass": false,
+      "prompt": "Qu'est ce qu'est l'hétérogénéité des services ?",
+      "modelAnswer": "Le secteur tertiaire rassemble des activités très différentes, tant par leur organisation que par leurs besoins de localisation. Cette hétérogénéité s'explique notamment par la nature de la clientèle (B2B ou B2C), le mode de financement, l'intensité capitalistique, les qualifications nécessaires, la fréquence de consommation, le degré de standardisation et l'importance des interactions avec les clients.\n\nCes caractéristiques influencent directement la localisation des services. Les services nécessitant des contacts fréquents avec les consommateurs recherchent généralement une proximité avec leur clientèle. Les services spécialisés aux entreprises privilégient souvent les métropoles, où se concentrent les fonctions de commandement, les travailleurs qualifiés et les réseaux professionnels.\n\nÀ l'inverse, certains services standardisés ou réalisables à distance peuvent être localisés dans des territoires offrant des coûts plus faibles. Les technologies numériques permettent ainsi une dispersion de certaines fonctions, sans supprimer les avantages de la proximité pour les activités nécessitant des interactions complexes."
+    },
+    {
+      "id": "my8prh0w2wzfq1o",
+      "type": "open",
+      "courseId": "my8mnekona4r3e8",
+      "chapterId": "my8msdrwcftfmhl",
+      "sectionId": "my8ms09ohh3y880",
+      "needsEdit": false,
+      "manualClass": false,
+      "prompt": "Chaine de valeur et logistique (activités principales et activités de soutien) ?",
+      "modelAnswer": "Michael Porter (1986) décompose l’entreprise en activités principales et activités de soutien. La performance dépend de chaque maillon, mais aussi de leur coordination. La marge correspond à la valeur créée au-delà des coûts engagés. Le total de toutes les valeurs ajoutées d’un pays donne le PIB. Les dividendes = bénéfice/le nombre d’actionnaires. \n\nActivités principales\tActivités de soutien\nLogistique interne, production, logistique externe, commercialisation/vente, services après-vente\tInfrastructure de l’entreprise, ressources humaines, développement technologique, approvisionnements\n\nLa mondialisation des chaînes de valeur signifie que conception, composants, assemblage, logistique, vente et service peuvent être répartis entre plusieurs territoires et acteurs.\nChaîne de valeur et logistique : La chaîne de valeur rassemble toutes les activités qui contribuent à créer de la valeur, depuis les approvisionnements jusqu’au service après-vente. La logistique organise plus spécifiquement les flux matériels et informationnels entre les différentes opérations et les différents acteurs. Le supply chain management vise à synchroniser ces flux et à coordonner l’ensemble de la chaîne. La logistique vise à réduire le stockage qui coute cher. Le terme logistique vient du génie militaire."
+    },
+    {
+      "id": "my8ptehloosete7",
+      "type": "open",
+      "courseId": "my8mnekona4r3e8",
+      "chapterId": "my8mstm4nydiq2e",
+      "sectionId": "my8ms09ohh3y880",
+      "needsEdit": false,
+      "manualClass": false,
+      "prompt": "Révolution des transports, maritimisation ?",
+      "modelAnswer": "La révolution des transports combine hausse des capacités, vitesse et régularité, baisse de nombreux coûts et conteneurisation. Elle modifie la notion de distance : les territoires bien connectés deviennent relativement plus proches.\n•\tMarchandises : rôle du camion, maritimisation et intérêt des sites multimodaux eau–rail–route–air.\n•\tInformation : télécommunications et télématique permettent la coordination à distance.\n•\tPersonnes : automobile et transport aérien modifient l’accès aux services et au tourisme.\n\nLa maritimisation désigne l’importance croissante du transport maritime dans l’organisation des échanges et de la production. La conteneurisation facilite le passage d’un mode de transport à un autre et renforce les grands ports reliés à de vastes arrière-pays. Les ports les mieux connectés attirent entrepôts, plateformes multimodales et industries dépendantes des importations ou des exportations."
+    },
+    {
+      "id": "my8pvxjs68dqt8d",
+      "type": "open",
+      "courseId": "my8mnekona4r3e8",
+      "chapterId": "my8mstm4nydiq2e",
+      "sectionId": "my8ms09ohh3y880",
+      "needsEdit": false,
+      "manualClass": false,
+      "prompt": "Defintion : EVP, indice de performance logistiques, LSCI (indice de connectivité du transport maritime régulier), Hinterland, polarité portuaire et ses consequences spatiales ?",
+      "modelAnswer": "•\tEVP, équivalent vingt pieds : unité utilisée pour mesurer la capacité des navires et le trafic de conteneurs. Un conteneur standard de vingt pieds correspond à un EVP.\n•\tIndice de performance logistique (LPI) : indicateur de la Banque mondiale évaluant la performance logistique des pays à partir de six dimensions : efficacité douanière, qualité des infrastructures, organisation des expéditions internationales, compétence des services logistiques, traçabilité et respect des délais. Dans sa version historique fondée sur des enquêtes, il utilise une échelle de 1 à 5.\n•\tLSCI, indice de connectivité du transport maritime régulier : mesure le degré d’intégration d’un pays ou d’un port dans les réseaux maritimes internationaux.\n•\tHinterland ou arrière-pays : espace continental relié à un port et desservi par ses infrastructures routières, ferroviaires et fluviales.\n\nPolarité portuaire : un port devient un pôle lorsqu’il ne fait pas que recevoir des marchandises, mais concentre aussi des activités logistiques, industrielles et de commandement. La conteneurisation et la multimodalité renforcent les ports les mieux connectés, tandis que les ports moins accessibles risquent de perdre des flux.\nConséquence spatiale : la croissance du transport maritime favorise les grands littoraux industrialo-portuaires et les interfaces reliées à de vastes arrière-pays. Elle contribue cependant à concentrer les flux sur un nombre limité de ports dominants."
+    },
+    {
+      "id": "my8pwsvtnbpd9e4",
+      "type": "open",
+      "courseId": "my8mnekona4r3e8",
+      "chapterId": "my8mstm4nydiq2e",
+      "sectionId": "my8ms09ohh3y880",
+      "needsEdit": false,
+      "manualClass": false,
+      "prompt": "Géostratégies des transports maritimes ?",
+      "modelAnswer": "•\tGéostratégie des transports maritimes. La maritimisation s’accompagne d’une massification rapide des flux : selon les données historiques du support, le volume transporté par mer a été multiplié par trois en environ vingt-cinq ans depuis 1990, et 80 à 90 % des échanges physiques mondiaux de biens étaient réalisés par voie maritime en 2013. Le centre de gravité des réseaux s’est déplacé vers l’Asie, qui est passée de 6 % des flux en 1890 à 38 % en 2008 et domine désormais largement la hiérarchie des ports à conteneurs.\n•\tLes routes se concentrent dans plusieurs passages stratégiques, notamment les détroits de Malacca et d’Ormuz, Bab el-Mandeb, Gibraltar, le Bosphore et les canaux de Suez et de Panama. Ces passages sont essentiels au commerce mondial, mais constituent aussi des points de vulnérabilité.\n•\tLa puissance d’un port dépend de ses connexions maritimes, mais également de son hinterland. Elle repose sur la capacité à massifier et à acheminer les flux par la voie fluviale, le rail et la route. Pour Liège et la Wallonie, l’enjeu consiste à capter une partie des flux des ports d’Anvers et de Rotterdam en complémentarité avec ceux-ci, tout en faisant face à la concurrence de l’axe rhénan et de Duisburg.\n•\tLa performance portuaire ne se mesure donc pas uniquement en tonnes ou en EVP. Elle dépend aussi de la connectivité, de la valeur ajoutée logistique et industrielle, de la gouvernance, des infrastructures et de la capacité à limiter les conflits sociaux et environnementaux.\nDéfinition : La logistique est la gestion coordonnée des flux matériels et informationnels. Le juste-à-temps vise un approvisionnement ni trop tôt, pour limiter les stocks, ni trop tard, pour éviter la rupture.\nOn distingue l’établissement logistique, le site aménagé, le pôle regroupant plusieurs sites à l’échelle locale et l’aire logistique à l’échelle métropolitaine ou régionale."
+    },
+    {
+      "id": "my8pxdq1bw51smq",
+      "type": "open",
+      "courseId": "my8mnekona4r3e8",
+      "chapterId": "my8mtq7fhzvwgqq",
+      "sectionId": "my8ms09ohh3y880",
+      "needsEdit": false,
+      "manualClass": false,
+      "prompt": "Franchise définition :",
+      "modelAnswer": "La franchise permet à une enseigne de se développer rapidement : le franchiseur fournit marque, concept, approvisionnement et assistance ; le franchisé investit et exploite à ses risques selon un contrat. Elle se distingue du succursalisme, où la maison mère possède directement les points de vente. Permet de changer le personnel et donc d’engager des jeunes (pas encore indexé) = réduction des couts et diminution des risques (le franchisé prend le risque à la place de la maison mère)."
+    },
+    {
+      "id": "my8pz6apenacwdr",
+      "type": "open",
+      "courseId": "my8mnekona4r3e8",
+      "chapterId": "my8mtq7fhzvwgqq",
+      "sectionId": "my8ms09ohh3y880",
+      "needsEdit": false,
+      "manualClass": false,
+      "prompt": "Modele de Zara/Inditex VS H&M VS IKEA ? \n\nAdaptation des strategies commerciales ?",
+      "modelAnswer": "Les stratégies d'implantation commerciale évoluent en fonction des habitudes de consommation, de la concurrence et de l'accessibilité des marchés.\nIKEA illustre cette adaptation. Son modèle historique repose principalement sur de grands magasins périphériques, nécessitant d'importantes surfaces foncières et une bonne accessibilité automobile. Le développement du commerce en ligne et l'évolution des comportements d'achat favorisent cependant la diversification des formats commerciaux, notamment avec des points de vente plus petits et davantage intégrés aux espaces urbains.\nCet exemple montre que les entreprises ne conservent pas nécessairement la même stratégie spatiale au cours de leur développement. Elles doivent adapter leurs implantations aux transformations des marchés et aux contraintes territoriales.\n\nModèle\tProduction\tDistribution\tExemple\nIndustriel\tIntégrée\tFranchisée\tMango\nPatrimonial\tIntégrée\tIntégrée\tZara\nCommerçant\tExternalisée\tIntégrée\tH&M\nTransactionnel\tExternalisée\tExternalisée\tCamaïeu"
+    },
+    {
+      "id": "my8pzvxlyj2s9vz",
+      "type": "open",
+      "courseId": "my8mnekona4r3e8",
+      "chapterId": "my8mtq7fhzvwgqq",
+      "sectionId": "my8ms09ohh3y880",
+      "needsEdit": false,
+      "manualClass": false,
+      "prompt": "Fenetre d'opportunité definition ;",
+      "modelAnswer": "période pendant laquelle un marché offre à une enseigne une croissance suffisante, une concurrence encore limitée et un niveau de risque acceptable. Lorsque le marché se sature, l’avantage d’une nouvelle implantation diminue."
+    },
+    {
+      "id": "my8q0cvlsa6lgr5",
+      "type": "open",
+      "courseId": "my8mnekona4r3e8",
+      "chapterId": "my8mtq7fhzvwgqq",
+      "sectionId": "my8ms09ohh3y880",
+      "needsEdit": false,
+      "manualClass": false,
+      "prompt": "Approche évolutionniste",
+      "modelAnswer": "Les choix présents dépendent des compétences accumulées, des réseaux et des décisions antérieures. Cette dépendance au sentier explique l’inertie : une grande firme ne change pas instantanément de stratégie. (comparaison avec les paquebots)"
+    },
+    {
+      "id": "my8q0lls428cbs1",
+      "type": "open",
+      "courseId": "my8mnekona4r3e8",
+      "chapterId": "my8mtq7fhzvwgqq",
+      "sectionId": "my8ms09ohh3y880",
+      "needsEdit": false,
+      "manualClass": false,
+      "prompt": "Ancrage ou embeddedness",
+      "modelAnswer": "les décisions d’une firme dépendent de son histoire et de son environnement. L’ancrage sociétal renvoie à la culture et à l’origine de l’entreprise ; l’ancrage territorial à ses implantations et aux caractéristiques locales ; l’ancrage relationnel à ses réseaux de fournisseurs, partenaires et acteurs immobiliers."
+    },
+    {
+      "id": "my8q23xtafynb4k",
+      "type": "open",
+      "courseId": "my8mnekona4r3e8",
+      "chapterId": "my8mtq7fhzvwgqq",
+      "sectionId": "my8ms09ohh3y880",
+      "needsEdit": false,
+      "manualClass": false,
+      "prompt": "Internationalisation du commerce de détail., choix de pays d'implantation, intégration et déploiement spatiale ?",
+      "modelAnswer": "Le commerce de détail constitue le dernier maillon de la chaîne de distribution. Il vend principalement des marchandises en petites quantités aux particuliers : il relève donc essentiellement du B2C, en magasin ou hors magasin.\nLe choix d’un pays d’implantation dépend de quatre éléments principaux : l’attractivité du marché, le risque économique et politique, le degré de saturation et la pression temporelle (étude d’implantation faite par des géographes qui peut justifier un Chiffre d’Affaires). La fenêtre d’opportunité évolue en quatre phases : ouverture, sommet, maturation et fermeture. Une entreprise peut entrer par un partenariat local lorsque le marché s’ouvre, exploiter directement ses magasins pendant la croissance, cibler les principales villes lors de la maturation, puis privilégier l’acquisition d’acteurs existants lorsque l’immobilier devient coûteux et la concurrence intense.\nDans les chaînes pilotées par les acheteurs, fréquentes dans le vêtement, les marques et distributeurs contrôlent la conception, l’approvisionnement et la commercialisation, mais peuvent externaliser la fabrication. H&M correspond surtout à ce modèle. Zara conserve une intégration plus forte afin de réagir rapidement aux informations remontant des magasins, de limiter les stocks et de renouveler fréquemment l’offre.\nLe déploiement spatial d’un réseau peut suivre une hiérarchie urbaine ascendante ou descendante, rester concentré sur certaines villes ou se diffuser progressivement par proximité. Le choix dépend de la nationalité et de l’histoire de la firme, de son organisation, du niveau de gamme, de la taille des magasins, de la concurrence et de l’offre immobilière. Les investisseurs, promoteurs et commercialisateurs participent donc directement à la géographie des implantations."
+    },
+    {
+      "id": "my8q2ir4axp68ns",
+      "type": "open",
+      "courseId": "my8mnekona4r3e8",
+      "chapterId": "my8mu5h009aim04",
+      "sectionId": "my8ms09ohh3y880",
+      "needsEdit": false,
+      "manualClass": false,
+      "prompt": "PME",
+      "modelAnswer": "Les PME comptent moins de 250 travailleurs selon la définition européenne. Elles sont généralement plus souples et plus adaptables que les grandes entreprises, mais accèdent plus difficilement aux marchés financiers et dépendent davantage de l’implication de l’entrepreneur."
+    },
+    {
+      "id": "my8q2xqiqx94m37",
+      "type": "open",
+      "courseId": "my8mnekona4r3e8",
+      "chapterId": "my8mu5h009aim04",
+      "sectionId": "my8ms09ohh3y880",
+      "needsEdit": false,
+      "manualClass": false,
+      "prompt": "IDE",
+      "modelAnswer": "Les grandes entreprises peuvent rechercher des économies d’échelle et se déployer à l’étranger par des investissements directs étrangers, c’est-à-dire des investissements donnant un contrôle durable sur une activité située dans un autre pays.\nDeux formes de croissance doivent être distinguées :\n•\tcroissance interne : création de nouvelles capacités, de nouveaux établissements ou de nouvelles activités par l’entreprise elle-même ;\n•\tcroissance externe : développement par fusion, acquisition ou prise de contrôle d’une autre entreprise.\nUne grande firme peut être intégrée, lorsqu’elle contrôle une grande partie de sa chaîne de valeur, ou fragmentée, lorsqu’elle répartit ou externalise ses fonctions entre plusieurs entreprises et territoires."
+    },
+    {
+      "id": "my8q3o9d5atlt50",
+      "type": "open",
+      "courseId": "my8mnekona4r3e8",
+      "chapterId": "my8muop0hjk7e9k",
+      "sectionId": "my8muf6ld4kpfb2",
+      "needsEdit": false,
+      "manualClass": false,
+      "prompt": "Innovations et innovations de rupture ?",
+      "modelAnswer": "L’innovation ne se réduit pas aux technologies. Elle peut concerner le produit, le procédé, l’organisation, le marketing ou la gestion. Les NTIC (nouvelles technologies de l’information et de la communication) transforment à la fois les services existants et créent de nouvelles activités.\nTerritoire innovant : Ce n’est pas seulement un lieu accueillant des entreprises innovantes. C’est un milieu socio-économique qui favorise apprentissage, créativité, coopération, formation et accès aux connaissances.\nLes laboratoires universitaires et les grandes entreprises favorisent la métropolisation des activités à haute valeur ajoutée. Les spin-offs valorisent des connaissances issues notamment de la recherche ; une spin-out quitte une organisation pour devenir indépendante.\n\nInnovation de rupture : une innovation de rupture modifie profondément un marché, les comportements des consommateurs ou les méthodes de production. Elle peut fragiliser les entreprises et les territoires spécialisés dans les anciennes technologies. L’apparition du smartphone, notamment avec l’iPhone, a par exemple bouleversé le marché de la téléphonie mobile et affaibli des entreprises comme Nokia. Une innovation produit donc toujours des territoires et des acteurs qui gagnent, tandis que d’autres perdent ou doivent se reconvertir."
+    },
+    {
+      "id": "my8q3yghj92rogk",
+      "type": "open",
+      "courseId": "my8mnekona4r3e8",
+      "chapterId": "my8muop0hjk7e9k",
+      "sectionId": "my8muf6ld4kpfb2",
+      "needsEdit": false,
+      "manualClass": false,
+      "prompt": "Évolution des systèmes de production",
+      "modelAnswer": "Dans le capitalisme industriel traditionnel, l'organisation productive repose principalement sur une succession relativement linéaire : mobilisation des ressources, transformation technique, production et commercialisation. Les entreprises cherchent notamment à augmenter les volumes produits et à réduire les coûts unitaires.\nAvec la globalisation et le développement des technologies de l'information, les relations entre recherche, production et marché deviennent davantage interactives. Les entreprises utilisent les informations provenant des consommateurs pour adapter leurs produits, modifier leurs procédés et accélérer l'innovation.\nCette évolution favorise le raccourcissement des cycles de renouvellement des produits, la fragmentation internationale des chaînes de valeur et la concentration des fonctions d'innovation dans les territoires disposant de compétences scientifiques et technologiques.\nLes deux systèmes ne s'excluent toutefois pas : des productions standardisées et relativement linéaires continuent de coexister avec des organisations plus flexibles et innovantes."
+    },
+    {
+      "id": "my8q5v6000rhyha",
+      "type": "open",
+      "courseId": "my8mnekona4r3e8",
+      "chapterId": "my8mv044vcf9tyu",
+      "sectionId": "my8muf6ld4kpfb2",
+      "needsEdit": false,
+      "manualClass": false,
+      "prompt": "Internationalisation Transnationalisation Globalisation : période et caractéristique ?",
+      "modelAnswer": "Étape\tPériode indicative du cours\tCaractéristique\nInternationalisation\tJusqu’aux années 1960\tDéveloppement des flux d’exportation et complémentarités entre pays.\nTransnationalisation\tAnnées 1960–1980\tEssor des firmes multinationales, IDE (investissements directs étrangers) et implantations à l’étranger.\nGlobalisation\tDepuis les années 1980–1990\tRéseaux mondiaux de production et d’information, ouverture des frontières et finance globalisée."
+    },
+    {
+      "id": "my8q6g14igkbjrp",
+      "type": "open",
+      "courseId": "my8mnekona4r3e8",
+      "chapterId": "my8mv044vcf9tyu",
+      "sectionId": "my8muf6ld4kpfb2",
+      "needsEdit": false,
+      "manualClass": false,
+      "prompt": "Délocalisation (subtilité)",
+      "modelAnswer": "Une délocalisation est un transfert d’activité vers l’étranger. Un déplacement vers la périphérie dans le même pays relève plutôt de l’exurbanisation. Les gains de productivité expliquent une part majeure des pertes d’emplois industriels ; les délocalisations ont cependant des effets sectoriels et régionaux concentrés. Emplois robotisé ou délocalisé en fonctions du salaire."
+    },
+    {
+      "id": "my8q7pns87rxqf8",
+      "type": "open",
+      "courseId": "my8mnekona4r3e8",
+      "chapterId": "my8mv044vcf9tyu",
+      "sectionId": "my8muf6ld4kpfb2",
+      "needsEdit": false,
+      "manualClass": false,
+      "prompt": "Mutations sociales et évolution des services --> globalisation financière ?",
+      "modelAnswer": "La croissance et la localisation des services sont également influencées par les transformations de la société :\n- vieillissement de la population et développement des besoins de santé et d’aide aux personnes ;\n- réduction de la taille des ménages et éclatement de certaines structures familiales ;\n- augmentation du niveau de formation ;\n- progression du travail féminin ;\n- accroissement du temps consacré aux loisirs ;\n- multiculturalisme et diversification des besoins ;\n- augmentation moyenne des revenus, mais aussi dualisation sociale et inégalités d’accès aux services.\n\nCes évolutions stimulent les services aux personnes, la santé, la culture, l’éducation et les loisirs. Elles entraînent simultanément une externalisation de certaines tâches, comme la garde des enfants ou le nettoyage, et un développement du **self-service**, par exemple dans la distribution, le bricolage ou les services numériques.\n\nLes pouvoirs publics interviennent comme producteurs, financeurs ou régulateurs des services. Ils peuvent produire directement un service, le cofinancer ou confier sa réalisation à un opérateur privé.\n\nLa globalisation financière tend vers un marché des capitaux unique, global et intégré. Télécommunications, déréglementation, innovations financières et internationalisation des portefeuilles accroissent la mobilité des capitaux. Les actionnaires exercent davantage de pression sur les managers, ce qui favorise recentrage, externalisation, restructuration et parfois délocalisation."
+    },
+    {
+      "id": "my8q8serj3ik0ab",
+      "type": "open",
+      "courseId": "my8mnekona4r3e8",
+      "chapterId": "my8mvaekihaij9u",
+      "sectionId": "my8muf6ld4kpfb2",
+      "needsEdit": false,
+      "manualClass": false,
+      "prompt": "Société postindustrielle ou néo-industrielle ?",
+      "modelAnswer": "Thèse postindustrielle\tCorrection néo-industrielle\nBell et Touraine, fin des années 1960–début 1970 : recul relatif de l’agriculture puis de l’industrie dans l’emploi, progression des services, du savoir et des cols blancs.\tAprès la crise des années 1970 : l’industrie reste centrale ; services et industrie se développent ensemble. L’externalisation transfère statistiquement des emplois industriels vers le tertiaire.\n\nIdée centrale : La tertiarisation de l’emploi ne signifie pas automatiquement que l’économie se détache de l’industrie : recherche, finance, logistique, marketing et maintenance restent articulés à la production.\n\nLecture de l’évolution sectorielle de l’emploi : la thèse postindustrielle représente généralement l’évolution de l’emploi au moyen de trois courbes. L’emploi agricole diminue progressivement, l’emploi industriel augmente puis recule, tandis que l’emploi dans les services progresse continuellement. Le « point des trois tiers » correspond au moment théorique où l’agriculture, l’industrie et les services représentent chacun environ un tiers de l’emploi. Le point culminant de la courbe industrielle marque le début de la désindustrialisation de l’emploi. Ces étapes ne sont toutefois pas atteintes au même moment dans tous les pays."
+    },
+    {
+      "id": "my8q9km8cexfoii",
+      "type": "open",
+      "courseId": "my8mnekona4r3e8",
+      "chapterId": "my8mw1d0g6kvwn4",
+      "sectionId": "my8mvgc3o5he1jj",
+      "needsEdit": false,
+      "manualClass": false,
+      "prompt": "Les cycles de Kondratieff ?",
+      "modelAnswer": "Les cycles de Kondratieff constituent une grille de lecture en cycles longs d’environ 50 à 60 ans, associés à la diffusion d’innovations majeures. Chaque cycle alterne expansion, sommet, récession et dépression et produit une nouvelle géographie économique. \n\nCycle\tPériode indicative\tInnovations dominantes\tLocalisations favorisées\n1\t1780–1840\tMachine à vapeur, textile\tAngleterre et régions charbonnières\n2\t1840–1890\tChemin de fer, sidérurgie\tBassins miniers et charbonniers, dont la Wallonie\n3\t1890–1940\tÉlectricité, chimie, moteur à explosion\tGrandes villes et régions métropolitaines\n4\t1940–1990\tPétrochimie, automobile, électronique\tLittoraux industrialo-portuaires et métropoles, lieux de transfert. \n5\tDepuis env. 1990, discuté\tInformatique, télécommunications, connaissance, énergies renouvelables VS nouveaux pétrole. \tTechnopoles, métropoles mondiales, régions innovantes"
+    },
+    {
+      "id": "my8qaaaw0ec88x4",
+      "type": "open",
+      "courseId": "my8mnekona4r3e8",
+      "chapterId": "my8mw1d0g6kvwn4",
+      "sectionId": "my8mvgc3o5he1jj",
+      "needsEdit": false,
+      "manualClass": false,
+      "prompt": "Inertie industrielle et reconversion territoriale : l'exemple wallon ?",
+      "modelAnswer": "L'évolution des facteurs de localisation ne provoque pas immédiatement le déplacement des activités industrielles. Les investissements déjà réalisés, les infrastructures, les qualifications de la main-d'œuvre et les réseaux de fournisseurs créent une inertie territoriale.\nLa Wallonie illustre ce phénomène. Son industrialisation s'est historiquement appuyée sur les ressources charbonnières, la sidérurgie et les infrastructures de transport. Le développement de nouvelles technologies, la diversification des sources d'énergie et la transformation des marchés ont progressivement réduit certains de ses avantages historiques.\nCependant, les activités industrielles ne disparaissent pas immédiatement lorsque leurs conditions initiales de localisation deviennent moins favorables. Leur maintien, leur déclin ou leur reconversion dépendent notamment des investissements, des politiques publiques et de la capacité des territoires à développer de nouvelles spécialisations."
+    },
+    {
+      "id": "my8qbj35r1t4sds",
+      "type": "open",
+      "courseId": "my8mnekona4r3e8",
+      "chapterId": "my8mw1d0g6kvwn4",
+      "sectionId": "my8mvgc3o5he1jj",
+      "needsEdit": false,
+      "manualClass": false,
+      "prompt": "Quels sont les limites du système de Kondratieff ?",
+      "modelAnswer": "La périodisation, surtout du cinquième cycle, est discutée. Les anciennes activités ne disparaissent pas immédiatement : l’inertie industrielle prolonge des localisations devenues moins avantageuse"
+    },
+    {
+      "id": "my8qbsr5b30mdyq",
+      "type": "open",
+      "courseId": "my8mnekona4r3e8",
+      "chapterId": "my8mw1d0g6kvwn4",
+      "sectionId": "my8mvgc3o5he1jj",
+      "needsEdit": false,
+      "manualClass": false,
+      "prompt": "Révolution énergétique et localisation",
+      "modelAnswer": "l’énergie a longtemps constitué un facteur majeur de localisation industrielle, notamment à proximité des bassins charbonniers. Le développement de l’électricité, du gaz et des réseaux de transport énergétique a progressivement permis aux entreprises de s’éloigner des sources d’énergie. Cette contrainte n’a cependant pas disparu. Les prix de l’énergie, la sécurité de l’approvisionnement et les tensions géopolitiques peuvent à nouveau influencer fortement les localisations. La guerre en Ukraine a, par exemple, renforcé le recours européen au gaz naturel liquéfié importé par voie maritime (USA), ce qui valorise certains ports et terminaux énergétiques."
+    },
+    {
+      "id": "my8qcsfc9r8083w",
+      "type": "open",
+      "courseId": "my8mnekona4r3e8",
+      "chapterId": "my8mw9n0d57pnn3",
+      "sectionId": "my8mvgc3o5he1jj",
+      "needsEdit": false,
+      "manualClass": false,
+      "prompt": "Fordisme et post-Fordisme",
+      "modelAnswer": "Dimension\tFordisme, 1945–1975\tPost-fordisme, apd 1970-75\nDemande\tPrévisible, consommation de masse\tDifférenciée, instable, préférence pour la variété\nProduction\tGrandes séries standardisées\tPetites séries, renouvellement, sur-mesure industriel\nTravail\tTaylorisme, chaîne, tâches banalisées\tPolyvalence, sous-traitance et flexibilité\nOrganisation\tGrande entreprise intégrée, hiérarchie lourde\tRéseaux d’entreprises, structures souples, externalisation, hiérarchie plus horizontale\nRégulation\tSalaires et politiques keynésiennes soutiennent la consommation\tConcurrence accrue, adaptation rapide, financiarisation, flexibilisation du travail et réorganisation des relations entre entreprises.\n\nLa crise du fordisme : saturation des marchés, concurrence internationale, chocs pétroliers et rigidité du système.\nLa flexibilité post-fordiste peut être numérique (volume d’emploi), fonctionnelle (répartition des tâches), économique (salaires), technique (outils programmables) ou organisationnelle (structures souples).\nMécanisme spatial : Le fordisme favorisait les grands bassins de main-d’œuvre et marchés de masse. Le post-fordisme fragmente les fonctions : innovation et commandement se concentrent dans les métropoles, production et logistique peuvent se déplacer selon coûts et accessibilité.\n\n\nL'école de la régulation cherche à expliquer comment une économie capitaliste parvient à maintenir une certaine stabilité malgré les tensions entre production, consommation, salaires et profits.\nUn régime d'accumulation correspond à une organisation relativement cohérente de la production, de la répartition des revenus et de la consommation, permettant la poursuite de la croissance économique. Son fonctionnement dépend d'un mode de régulation, c'est-à-dire d'un ensemble d'institutions, de règles et de compromis sociaux.\nLe fordisme repose notamment sur la production de masse, les gains de productivité, la progression des salaires et la consommation de masse. Cette organisation favorise un certain équilibre entre l'augmentation de la production et celle de la demande.\nÀ partir des années 1970, les difficultés économiques, la saturation de certains marchés et la concurrence internationale fragilisent ce modèle. Les entreprises recherchent alors davantage de flexibilité, d'externalisation et d'internationalisation, caractéristiques généralement associées au post-fordisme.\nCes transformations modifient la géographie économique en favorisant la réorganisation des bassins industriels et la dispersion de certaines fonctions productives."
+    },
+    {
+      "id": "my8qej6xbcwqm9c",
+      "type": "open",
+      "courseId": "my8mnekona4r3e8",
+      "chapterId": "my8mwmr0ibkz6ad",
+      "sectionId": "my8mvgc3o5he1jj",
+      "needsEdit": false,
+      "manualClass": false,
+      "prompt": "Externalités définition et exemples :\n+ condition coeur périphérie ?",
+      "modelAnswer": "Définition : Une externalité est l’effet positif ou négatif de l’activité d’un agent sur un autre, sans transaction marchande directe.\n\nConcept\tMécanisme\tExemple\nÉconomie d’échelle\tLe coût moyen baisse quand le volume produit augmente.\tGrande usine ou réseau logistique.\nÉconomie de localisation\tEntreprises similaires concentrées : main-d’œuvre spécialisée, fournisseurs, réputation.\tDistrict industriel ou cluster sectoriel.\nÉconomie d’urbanisation\tActivités diverses profitent d’un grand marché, d’infrastructures et de services variés.\tMétropole.\nDéséconomie\tLa concentration produit aussi congestion, hausse foncière et nuisances.\tTemps de transport et loyers élevés. \n\nCondition cœur–périphérie : La concentration dans une région-centre est favorisée lorsque les coûts de transport sont faibles, les économies d’échelle fortes et les consommateurs attachés à la diversité. Paradoxalement, une baisse des coûts de transport peut permettre de concentrer la production en quelques pôles puis de desservir les périphéries.\nLes systèmes productifs locaux regroupent entreprises et institutions. Alfred Marshall (1890) inspire le district industriel ; Michael Porter (1990) popularise le cluster ; le GREMI étudie les milieux innovateurs. Les pôles de compétitivité constituent des formes plus institutionnalisées."
+    },
+    {
+      "id": "my8qfrj54wav0ep",
+      "type": "open",
+      "courseId": "my8mnekona4r3e8",
+      "chapterId": "my8mxd3gn20g1j0",
+      "sectionId": "my8mwx30dl80fc3",
+      "needsEdit": false,
+      "manualClass": false,
+      "prompt": "Zones franches : définition, c'est quoi, quels avantages ?",
+      "modelAnswer": "Définition : Une zone franche est un espace délimité bénéficiant d’un régime fiscal, douanier, financier ou administratif dérogatoire afin d’attirer les investissements et de stimuler commerce, industrie ou services. Un point franc applique un statut comparable à une entreprise ou à un site dispersé.\nLa zone crée un effet d’enclave : elle fonctionne partiellement comme un espace économique distinct du reste du territoire national. Les intrants peuvent être importés sans droits de douane, transformés puis réexportés ; une vente sur le marché national entraîne généralement le paiement des droits et taxes prévus.\n\n \nL’effet d’enclave combine fiscalité, douane, financement, infrastructures et simplification administrative pour réduire les coûts des entreprises.\n\nAvantage\tContenu\tEffet attendu\nFiscal\tImpôt faible ou nul pendant une durée définie\tAméliorer la rentabilité\nDouanier\tExemption sur intrants, exportations et impôt. \tFaciliter insertion dans les chaînes mondiales\nFinancier\tCrédit avantageux, rapatriement des bénéfices, pas de taxe sur le capital, pas de taxe sur les expatriées \tRéduire risque et coût du capital\nAdministratif\tGuichet unique et formalités simplifiées, appui des pouvoirs publics\tAccélérer l’implantation\nInfrastructurel\tTerrains viabilisés, énergie pas cher, locaux, ports/aéroports (nœuds de communication), \tRéduire coûts fixes et logistiques"
+    },
+    {
+      "id": "my8qhbqwc77zbvg",
+      "type": "open",
+      "courseId": "my8mnekona4r3e8",
+      "chapterId": "my8mxo2jpnkymbd",
+      "sectionId": "my8mwx30dl80fc3",
+      "needsEdit": false,
+      "manualClass": false,
+      "prompt": "Formes et vocations des zones franches (échelles et insertion territoriales, fonctionnement d'une zone franche commerciale) ?",
+      "modelAnswer": "Les régimes peuvent prendre la forme d’une zone unique, de multiples zones, de points francs dispersés ou d’une combinaison. Les localisations privilégient fréquemment ports, aéroports, frontières et grands axes, car la zone doit jouer un rôle d’interface.\n\nÉchelles et insertion territoriale. Une zone franche peut avoir une vocation mondiale, régionale ou transfrontalière selon l’origine et la destination de ses flux. Son intérêt pour le pays d’accueil dépend des relations qu’elle construit avec l’économie nationale : emplois, fournisseurs locaux, sous-traitance, investissements, formation et transferts technologiques. Une zone peu intégrée reste une enclave vulnérable aux délocalisations en cascade. Une zone intégrée à une stratégie nationale peut, au contraire, favoriser la diversification et la montée en gamme.\n\nFonctionnement d'une zone franche commerciale\nUne zone franche commerciale permet de stocker, de conditionner, de transformer ou de réexporter des marchandises sous un régime douanier particulier. Les produits provenant de l'étranger peuvent généralement y entrer avec une suspension de certains droits et taxes, selon la réglementation applicable.\nLorsque les marchandises sont réexportées, elles peuvent quitter la zone sans avoir été soumises aux droits d'importation ordinaires du pays d'accueil. En revanche, lorsqu'elles sont mises en libre circulation sur le marché national, les droits et taxes applicables doivent normalement être acquittés.\nCe fonctionnement favorise les activités d'entreposage, de transit, de transformation et de distribution internationale. Les zones franches constituent ainsi des interfaces entre les réseaux commerciaux mondiaux et les économies nationales."
+    },
+    {
+      "id": "my8qi1uwm0l80jn",
+      "type": "open",
+      "courseId": "my8mnekona4r3e8",
+      "chapterId": "my8myaibqt3ku8h",
+      "sectionId": "my8mwx30dl80fc3",
+      "needsEdit": false,
+      "manualClass": false,
+      "prompt": "Potentiel et limite / risque des zones franches ?",
+      "modelAnswer": "Potentiel\tLimite / risque\nCréation d’emplois, exportations et entrées de devises\tEmplois peu qualifiés, rémunérations faibles ou précarité\nTransferts de technologie et de savoir-faire\tFaibles liens avec fournisseurs locaux, enclave\nEffet de cluster et infrastructures\tDépendance envers quelques firmes ou marchés\nMontée en gamme sectorielle\tMaintien dans des activités à faible valeur ajoutée\nAttractivité internationale\tCoût fiscal pour l’État et concurrence entre territoires"
+    },
+    {
+      "id": "my8qjcigo5fpolc",
+      "type": "open",
+      "courseId": "my8mnekona4r3e8",
+      "chapterId": "my8myqot2b82jd5",
+      "sectionId": "my8mwx30dl80fc3",
+      "needsEdit": false,
+      "manualClass": false,
+      "prompt": "Exemples : progression de l’industrialisation en Asie et exemples du cours ?",
+      "modelAnswer": "Taïwan illustre une stratégie de sortie par le haut : agriculture, industries exportatrices intensives en travail, puis parcs scientifiques et hautes technologies.\n\nProgression de l’industrialisation en Asie : l’industrialisation s’est diffusée progressivement du Japon vers les nouveaux pays industrialisés d’Asie, puis vers la Chine et d’autres pays disposant d’une main-d’œuvre abondante et moins coûteuse. Les activités intensives en travail, comme le textile, ont ensuite été déplacées vers des pays tels que le Bangladesh. Ce déplacement progressif illustre la modification des avantages comparatifs : lorsque les salaires augmentent et que les économies montent en gamme, les productions les plus standardisées peuvent être transférées vers de nouveaux territoires.\n\nD’abord industries textiles car pas besoin de main d’œuvre qualifie. Puis sidérurgie, industrie de base qui prédisposent au reste de la chaine de production. Puis industries automobiles et chantiers navals. Puis électronique, … Sortie par le haut. Ex : Taiwan avant 1966 : agriculture, 1966 zone franche, 1986 parc technologique, maintenant tète de l’innovation (apd 2005). \n\n\nExemples : Shannon (Irlande) comme modèle aéroportuaire ; Djebel Ali comme interface portuaire mondiale ; Shenzhen comme zone économique spéciale intégrée à l’ouverture chinoise ; Maurice comme passage des activités manufacturières vers des services et une « cyber-économie » (super-connectivité) ; maquiladoras mexicaines comme points francs proches du marché américain ; Manaus pour attirer les industries au cœur de l’Amazonie : Colon et Porto-Rico comme modelés historiques. \nAttention : Les zones franches ne produisent pas automatiquement du développement. Le résultat dépend de leur articulation au territoire : fournisseurs locaux, formation, fiscalité, diffusion technologique, infrastructures et stratégie de diversification."
+    },
+    {
+      "id": "my8qjty0dzkt3xe",
+      "type": "open",
+      "courseId": "my8mnekona4r3e8",
+      "chapterId": "my8mzczg1ok9g2y",
+      "sectionId": "my8mz1nhjqy0hsx",
+      "needsEdit": false,
+      "manualClass": false,
+      "prompt": "Des territoires qui gagnent et d’autres qui perdent",
+      "modelAnswer": "Les innovations, la baisse des coûts de transport et les décisions des firmes reconfigurent les avantages comparatifs. Les territoires gagnants cumulent connectivité, qualifications, recherche, services spécialisés et capacité institutionnelle. Les territoires perdants subissent spécialisation ancienne, enclavement, dépendance à un grand employeur ou difficulté de reconversion.\nLes ports et plateformes multimodales gagnent un rôle de polarité lorsque l’industrie et la logistique se maritimisent. Les métropoles concentrent commandement, finance, innovation et services supérieurs. Les périphéries peuvent attirer des fonctions standardisées, mais restent vulnérables aux relocalisations en cascade.\nLien logique : Une même transformation produit simultanément concentration et dispersion : dispersion internationale des étapes standardisables, concentration métropolitaine des fonctions stratégiques et concentration logistique sur quelques interfaces."
+    },
+    {
+      "id": "my8qk6u0qkbv27s",
+      "type": "open",
+      "courseId": "my8mnekona4r3e8",
+      "chapterId": "my8n0rscpn7lkqm",
+      "sectionId": "my8mziir27be94u",
+      "needsEdit": false,
+      "manualClass": false,
+      "prompt": "Tuyaux",
+      "modelAnswer": "•\tDisjonction fonctionnels\n•\tRévolution des transports\n•\tPolarité portuaire\n•\tCycle de Kondratieff\n•\tZone franche\n•\tConséquence spatiale (pq là et pas ailleurs)\n•\t« il y a toujours des territoires qui gagnent et d’autres qui perdent »\n•\tFordisme/post-fordisme\n•\tTransport cout\n•\tÉconomie d’échelle"
     }
   ]
 }
